@@ -50,36 +50,39 @@ if not os.path.exists(CRM_FILE):
             "historique_interactions"
         ])
 
-client = 1
+def generer_crm(nombre_clients):
 
-while True:
+    client = 1
 
-    prenom = random.choice(prenoms)
-    nom = random.choice(noms)
+    for i in range(nombre_clients):
 
-    ligne = [
+        prenom = random.choice(prenoms)
+        nom = random.choice(noms)
 
-        f"C{client:05}",
+        ligne = [
 
-        nom,
+            f"C{client:05}",
 
-        prenom,
+            nom,
 
-        f"{prenom.lower()}.{nom.lower()}{client}@gmail.com",
+            prenom,
 
-        f"+2217{random.randint(0,8)}{random.randint(1000000,9999999)}",
+            f"{prenom.lower()}.{nom.lower()}{client}@gmail.com",
 
-        random.choice(villes),
+            f"+2217{random.randint(0,8)}{random.randint(1000000,9999999)}",
 
-        random.choice(interactions)
+            random.choice(villes),
 
-    ]
+            random.choice(interactions)
 
-    with open(CRM_FILE,"a",newline="",encoding="utf-8") as f:
-        csv.writer(f).writerow(ligne)
+        ]
 
-    print(ligne)
+        with open(CRM_FILE,"a",newline="",encoding="utf-8") as f:
+            csv.writer(f).writerow(ligne)
 
-    client += 1
+        print(ligne)
 
-    time.sleep(10)  # UNE PAUSE DE 10 SECONDES ENTRE CHAQUE CLIENT
+        client += 1
+
+
+    print(f"{nombre_clients} clients générés.")

@@ -39,41 +39,48 @@ if not os.path.exists(ADS_FILE):
             "conversions"
         ])
 
-campagne = 1
+def generer_publicites(nombre_campagnes):
 
-while True:
+    campagne = 1
 
-    impressions = random.randint(5000,50000)
 
-    clics = random.randint(300,5000)
+    for i in range(nombre_campagnes):
 
-    conversions = random.randint(20,300)
+        impressions = random.randint(5000,50000)
 
-    ligne = [
+        clics = random.randint(300,5000)
 
-        f"CAMP{campagne:04}",
+        conversions = random.randint(20,300)
 
-        random.choice(campagnes),
 
-        datetime.now().strftime("%Y-%m-%d %H:%M:%S"),
+        ligne = [
 
-        random.choice(plateformes),
+            f"CAMP{campagne:04}",
 
-        random.randint(100000,1500000),
+            random.choice(campagnes),
 
-        impressions,
+            datetime.now().strftime("%Y-%m-%d %H:%M:%S"),
 
-        clics,
+            random.choice(plateformes),
 
-        conversions
+            random.randint(100000,1500000),
 
-    ]
+            impressions,
 
-    with open(ADS_FILE,"a",newline="",encoding="utf-8") as f:
-        csv.writer(f).writerow(ligne)
+            clics,
 
-    print(ligne)
+            conversions
 
-    campagne += 1
+        ]
 
-    time.sleep(3)
+
+        with open(ADS_FILE,"a",newline="",encoding="utf-8") as f:
+            csv.writer(f).writerow(ligne)
+
+
+        print(ligne)
+
+        campagne += 1
+
+
+    print(f"{nombre_campagnes} campagnes générées.")

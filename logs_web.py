@@ -6,6 +6,20 @@ from datetime import datetime
 
 LOG_FILE = "logs_web.csv"
 
+def charger_ids(fichier, colonne):
+    ids = []
+
+    if not os.path.exists(fichier):
+        return ids
+
+    with open(fichier, "r", encoding="utf-8") as f:
+        lecteur = csv.DictReader(f)
+
+        for ligne in lecteur:
+            ids.append(ligne[colonne])
+
+    return ids
+
 pages = [
     "https://www.senmarket.sn/",
     "https://www.senmarket.sn/accueil",
@@ -78,34 +92,47 @@ if not os.path.exists(LOG_FILE):
             "page_visitee",
             "duree_visite_secondes",
             "utilisateur",
+            "client_id",
+            "campagne_id",
             "ville",
             "source_trafic",
             "navigateur",
             "appareil"
         ])
+        
 
-session = 1
+def generer_logs(nombre_logs):
 
-while True:
+    clients = charger_ids("crm.csv", "client_id")
+    campagnes = charger_ids("publicites.csv", "campagne_id")
 
-    ligne = [
-        f"S{session:06}",
-        datetime.now().strftime("%Y-%m-%d %H:%M:%S"),
-        random.choice(pages),
-        random.randint(10,300),
-        f"U{random.randint(1,5000):05}",
-        random.choice(villes),
-        random.choice(sources),
-        random.choice(navigateurs),
-        random.choice(appareils)
-    ]
+    session = 1
 
-    with open(LOG_FILE,"a",newline="",encoding="utf-8") as f:
-        csv.writer(f).writerow(ligne)
 
-    print(ligne)
+    for i in range(nombre_logs):
 
-    session += 1
-    
-    # UNE MINUTE DE PAUSE ENTRE CHAQUE VISITE
-    time.sleep(60)
+        ligne = [
+            f"S{session:06}",
+            datetime.now().strftime("%Y-%m-%d %H:%M:%S"),
+            random.choice(pages),
+            random.randint(10,300),
+            f"U{random.randint(1,5000):05}",
+            random.choice(clients),
+            random.choice(campagnes),
+            random.choice(villes),
+            random.choice(sources),
+            random.choice(navigateurs),
+            random.choice(appareils)
+        ]
+
+
+        with open(LOG_FILE,"a",newline="",encoding="utf-8") as f:
+            csv.writer(f).writerow(ligne)
+
+
+        print(ligne)
+
+        session += 1
+
+
+    print(f"{nombre_logs} logs générés.")

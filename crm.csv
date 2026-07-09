@@ -1,112 +1,1001 @@
 client_id,nom,prenom,email,telephone,ville,historique_interactions
-C00001,Mbaye,Ibrahima,ibrahima.mbaye1@gmail.com,+221769911081,Touba,Réclamation
-C00002,Sow,Mariama,mariama.sow2@gmail.com,+221752125052,Ziguinchor,Prospect
-C00003,Sarr,Khadija,khadija.sarr3@gmail.com,+221745973080,Ziguinchor,Relance commerciale
-C00004,Ndiaye,Khadija,khadija.ndiaye4@gmail.com,+221751356653,Mbour,Ajout au panier
-C00005,Faye,Ibrahima,ibrahima.faye5@gmail.com,+221719423584,Mbour,Premier contact
-C00006,Fall,Awa,awa.fall6@gmail.com,+221728714527,Dakar,Relance commerciale
-C00007,Ndiaye,Astou,astou.ndiaye7@gmail.com,+221745433187,Touba,Premier contact
-C00008,Mbaye,Astou,astou.mbaye8@gmail.com,+221742653651,Thiès,Réclamation
-C00009,Gueye,Seydina,seydina.gueye9@gmail.com,+221729308675,Dakar,Achat terminé
-C00010,Faye,Fatou,fatou.faye10@gmail.com,+221771111260,Dakar,Achat terminé
-C00011,Pouye,Astou,astou.pouye11@gmail.com,+221746332391,Saint-Louis,Ajout au panier
-C00012,Fall,Astou,astou.fall12@gmail.com,+221707705886,Thiès,Client fidèle
-C00013,Pouye,Moussa,moussa.pouye13@gmail.com,+221789601524,Saint-Louis,Client fidèle
-C00014,Fall,Awa,awa.fall14@gmail.com,+221708693002,Thiès,Ajout au panier
-C00015,Pouye,Moussa,moussa.pouye15@gmail.com,+221705032889,Saint-Louis,Premier contact
-C00016,Gueye,Cheikh,cheikh.gueye16@gmail.com,+221735550480,Thiès,Ajout au panier
-C00017,Pouye,Ibrahima,ibrahima.pouye17@gmail.com,+221787163302,Thiès,Premier contact
-C00018,Sow,Seynabou,seynabou.sow18@gmail.com,+221746073029,Touba,Réclamation
-C00019,Ndiaye,Mamadou,mamadou.ndiaye19@gmail.com,+221737984194,Saint-Louis,Ajout au panier
-C00020,Fall,Khadija,khadija.fall20@gmail.com,+221731708354,Touba,Prospect
-C00021,Pouye,Seynabou,seynabou.pouye21@gmail.com,+221766550365,Dakar,Premier contact
-C00022,Ba,Awa,awa.ba22@gmail.com,+221753819043,Mbour,Réclamation
-C00023,Sy,Mamadou,mamadou.sy23@gmail.com,+221708266052,Kaolack,Réclamation
-C00024,Fall,Khadija,khadija.fall24@gmail.com,+221712238979,Kaolack,Relance commerciale
-C00025,Diallo,Cheikh,cheikh.diallo25@gmail.com,+221707299855,Saint-Louis,Ajout au panier
-C00026,Ndiaye,Ibrahima,ibrahima.ndiaye26@gmail.com,+221716111369,Saint-Louis,Commande validée
-C00001,Pouye,Moussa,moussa.pouye1@gmail.com,+221715413808,Touba,Réclamation
-C00002,Sy,Cheikh,cheikh.sy2@gmail.com,+221735908699,Dakar,Prospect
-C00003,Gueye,Cheikh,cheikh.gueye3@gmail.com,+221769081543,Ziguinchor,Client fidèle
-C00004,Sy,Moussa,moussa.sy4@gmail.com,+221749234685,Saint-Louis,Relance commerciale
-C00005,Sarr,Mariama,mariama.sarr5@gmail.com,+221726328293,Dakar,Commande validée
-C00006,Gueye,Seynabou,seynabou.gueye6@gmail.com,+221765560009,Dakar,Réclamation
-C00007,Sarr,Awa,awa.sarr7@gmail.com,+221737487732,Dakar,Prospect
-C00008,Sow,Khadija,khadija.sow8@gmail.com,+221737907260,Dakar,Client fidèle
-C00009,Sarr,Awa,awa.sarr9@gmail.com,+221734377390,Thiès,Premier contact
-C00010,Ndiaye,Ibrahima,ibrahima.ndiaye10@gmail.com,+221782773993,Touba,Ajout au panier
-C00011,Sow,Mariama,mariama.sow11@gmail.com,+221739459892,Dakar,Commande validée
-C00012,Ndiaye,Astou,astou.ndiaye12@gmail.com,+221756165722,Thiès,Achat terminé
-C00013,Sy,Khadija,khadija.sy13@gmail.com,+221779119423,Dakar,Prospect
-C00014,Fall,Seynabou,seynabou.fall14@gmail.com,+221779382606,Kaolack,Premier contact
-C00015,Sarr,Fatou,fatou.sarr15@gmail.com,+221785206009,Kaolack,Prospect
-C00016,Sow,Astou,astou.sow16@gmail.com,+221788052895,Saint-Louis,Client fidèle
-C00017,Sarr,Seynabou,seynabou.sarr17@gmail.com,+221788488228,Ziguinchor,Client fidèle
-C00018,Sow,Seynabou,seynabou.sow18@gmail.com,+221764020511,Kaolack,Prospect
-C00019,Diallo,Mamadou,mamadou.diallo19@gmail.com,+221715948896,Mbour,Ajout au panier
-C00020,Fall,Seynabou,seynabou.fall20@gmail.com,+221701115921,Dakar,Premier contact
-C00021,Faye,Mamadou,mamadou.faye21@gmail.com,+221757522114,Saint-Louis,Relance commerciale
-C00022,Ndiaye,Ibrahima,ibrahima.ndiaye22@gmail.com,+221714451785,Ziguinchor,Prospect
-C00023,Gueye,Cheikh,cheikh.gueye23@gmail.com,+221708509827,Thiès,Réclamation
-C00024,Diop,Awa,awa.diop24@gmail.com,+221729894270,Saint-Louis,Ajout au panier
-C00025,Sarr,Khadija,khadija.sarr25@gmail.com,+221767115450,Thiès,Ajout au panier
-C00026,Ndiaye,Ibrahima,ibrahima.ndiaye26@gmail.com,+221748592568,Touba,Client fidèle
-C00027,Ndiaye,Seydina,seydina.ndiaye27@gmail.com,+221703562876,Kaolack,Relance commerciale
-C00028,Faye,Mariama,mariama.faye28@gmail.com,+221727717040,Thiès,Relance commerciale
-C00029,Sy,Moussa,moussa.sy29@gmail.com,+221751434071,Thiès,Premier contact
-C00030,Ndiaye,Mamadou,mamadou.ndiaye30@gmail.com,+221706609377,Mbour,Ajout au panier
-C00031,Ba,Fatou,fatou.ba31@gmail.com,+221755914007,Dakar,Relance commerciale
-C00032,Sarr,Seynabou,seynabou.sarr32@gmail.com,+221705693068,Kaolack,Relance commerciale
-C00033,Ba,Awa,awa.ba33@gmail.com,+221739767982,Kaolack,Réclamation
-C00034,Sow,Mariama,mariama.sow34@gmail.com,+221776161485,Ziguinchor,Premier contact
-C00035,Ndiaye,Mariama,mariama.ndiaye35@gmail.com,+221771469998,Saint-Louis,Réclamation
-C00036,Mbaye,Ibrahima,ibrahima.mbaye36@gmail.com,+221772440972,Ziguinchor,Client fidèle
-C00037,Mbaye,Fatou,fatou.mbaye37@gmail.com,+221753615811,Thiès,Commande validée
-C00038,Fall,Ibrahima,ibrahima.fall38@gmail.com,+221773603159,Mbour,Commande validée
-C00039,Pouye,Ibrahima,ibrahima.pouye39@gmail.com,+221755483112,Mbour,Achat terminé
-C00040,Ba,Fatou,fatou.ba40@gmail.com,+221757391080,Touba,Ajout au panier
-C00041,Mbaye,Seydina,seydina.mbaye41@gmail.com,+221777599148,Thiès,Achat terminé
-C00042,Fall,Awa,awa.fall42@gmail.com,+221706235277,Mbour,Commande validée
-C00043,Fall,Seydina,seydina.fall43@gmail.com,+221769107655,Saint-Louis,Réclamation
-C00044,Diallo,Khadija,khadija.diallo44@gmail.com,+221718304198,Dakar,Prospect
-C00045,Pouye,Ibrahima,ibrahima.pouye45@gmail.com,+221764311432,Ziguinchor,Réclamation
-C00046,Fall,Seynabou,seynabou.fall46@gmail.com,+221709598164,Kaolack,Réclamation
-C00047,Diallo,Mariama,mariama.diallo47@gmail.com,+221756299174,Mbour,Réclamation
-C00048,Ndiaye,Fatou,fatou.ndiaye48@gmail.com,+221784793485,Kaolack,Relance commerciale
-C00049,Ba,Astou,astou.ba49@gmail.com,+221768545137,Saint-Louis,Commande validée
-C00050,Pouye,Moussa,moussa.pouye50@gmail.com,+221712686063,Thiès,Ajout au panier
-C00051,Fall,Awa,awa.fall51@gmail.com,+221756909811,Dakar,Réclamation
-C00052,Gueye,Ibrahima,ibrahima.gueye52@gmail.com,+221779586542,Mbour,Réclamation
-C00053,Pouye,Ibrahima,ibrahima.pouye53@gmail.com,+221765371071,Dakar,Achat terminé
-C00054,Faye,Seydina,seydina.faye54@gmail.com,+221717114875,Kaolack,Relance commerciale
-C00055,Gueye,Moussa,moussa.gueye55@gmail.com,+221738548372,Thiès,Prospect
-C00056,Sarr,Mariama,mariama.sarr56@gmail.com,+221785674431,Thiès,Prospect
-C00057,Ba,Fatou,fatou.ba57@gmail.com,+221728448006,Ziguinchor,Relance commerciale
-C00058,Diop,Mariama,mariama.diop58@gmail.com,+221703516422,Saint-Louis,Ajout au panier
-C00059,Pouye,Moussa,moussa.pouye59@gmail.com,+221751818003,Thiès,Achat terminé
-C00060,Pouye,Seydina,seydina.pouye60@gmail.com,+221747576611,Kaolack,Client fidèle
-C00061,Gueye,Cheikh,cheikh.gueye61@gmail.com,+221737497096,Ziguinchor,Commande validée
-C00062,Sow,Khadija,khadija.sow62@gmail.com,+221775993178,Kaolack,Commande validée
-C00063,Sy,Cheikh,cheikh.sy63@gmail.com,+221774276053,Mbour,Prospect
-C00064,Ndiaye,Cheikh,cheikh.ndiaye64@gmail.com,+221708411932,Thiès,Prospect
-C00065,Diallo,Mariama,mariama.diallo65@gmail.com,+221754107703,Touba,Réclamation
-C00066,Sarr,Awa,awa.sarr66@gmail.com,+221715194935,Saint-Louis,Ajout au panier
-C00067,Faye,Astou,astou.faye67@gmail.com,+221719268178,Mbour,Client fidèle
-C00068,Sarr,Moussa,moussa.sarr68@gmail.com,+221701813024,Thiès,Achat terminé
-C00069,Sarr,Cheikh,cheikh.sarr69@gmail.com,+221762219235,Mbour,Client fidèle
-C00070,Ba,Ibrahima,ibrahima.ba70@gmail.com,+221719053343,Saint-Louis,Relance commerciale
-C00071,Mbaye,Moussa,moussa.mbaye71@gmail.com,+221708567330,Kaolack,Réclamation
-C00072,Diallo,Ibrahima,ibrahima.diallo72@gmail.com,+221728413851,Dakar,Prospect
-C00073,Mbaye,Cheikh,cheikh.mbaye73@gmail.com,+221727972544,Saint-Louis,Relance commerciale
-C00074,Diop,Khadija,khadija.diop74@gmail.com,+221738940870,Saint-Louis,Relance commerciale
-C00075,Sarr,Seydina,seydina.sarr75@gmail.com,+221733081325,Ziguinchor,Client fidèle
-C00076,Diop,Ibrahima,ibrahima.diop76@gmail.com,+221711586673,Ziguinchor,Prospect
-C00077,Diop,Mariama,mariama.diop77@gmail.com,+221757805264,Touba,Premier contact
-C00078,Sy,Fatou,fatou.sy78@gmail.com,+221757821339,Mbour,Prospect
-C00079,Diallo,Mariama,mariama.diallo79@gmail.com,+221702149445,Touba,Commande validée
-C00080,Fall,Awa,awa.fall80@gmail.com,+221788281814,Kaolack,Premier contact
-C00081,Ba,Seydina,seydina.ba81@gmail.com,+221771932878,Kaolack,Prospect
-C00082,Sy,Seydina,seydina.sy82@gmail.com,+221743841290,Dakar,Client fidèle
-C00083,Gueye,Cheikh,cheikh.gueye83@gmail.com,+221749987074,Kaolack,Commande validée
-C00084,Diop,Seynabou,seynabou.diop84@gmail.com,+221705135209,Touba,Commande validée
-C00085,Ba,Ibrahima,ibrahima.ba85@gmail.com,+221705615795,Saint-Louis,Commande validée
+C00001,Diallo,Khadija,khadija.diallo1@gmail.com,+221756917928,Ziguinchor,Achat terminé
+C00002,Sarr,Awa,awa.sarr2@gmail.com,+221742625503,Ziguinchor,Commande validée
+C00003,Sy,Fatou,fatou.sy3@gmail.com,+221748393776,Mbour,Premier contact
+C00004,Faye,Seydina,seydina.faye4@gmail.com,+221707991317,Touba,Ajout au panier
+C00005,Faye,Moussa,moussa.faye5@gmail.com,+221787932044,Mbour,Achat terminé
+C00006,Diallo,Moussa,moussa.diallo6@gmail.com,+221753724425,Saint-Louis,Relance commerciale
+C00007,Sarr,Mamadou,mamadou.sarr7@gmail.com,+221773992037,Thiès,Commande validée
+C00008,Mbaye,Cheikh,cheikh.mbaye8@gmail.com,+221701842853,Mbour,Réclamation
+C00009,Diallo,Cheikh,cheikh.diallo9@gmail.com,+221758483573,Mbour,Premier contact
+C00010,Sarr,Khadija,khadija.sarr10@gmail.com,+221756043370,Touba,Client fidèle
+C00011,Mbaye,Ibrahima,ibrahima.mbaye11@gmail.com,+221709595606,Dakar,Commande validée
+C00012,Diop,Fatou,fatou.diop12@gmail.com,+221722356311,Mbour,Achat terminé
+C00013,Sy,Khadija,khadija.sy13@gmail.com,+221705400016,Kaolack,Achat terminé
+C00014,Fall,Awa,awa.fall14@gmail.com,+221765472596,Thiès,Achat terminé
+C00015,Mbaye,Moussa,moussa.mbaye15@gmail.com,+221777196108,Mbour,Commande validée
+C00016,Diallo,Mariama,mariama.diallo16@gmail.com,+221755077439,Kaolack,Réclamation
+C00017,Ndiaye,Seydina,seydina.ndiaye17@gmail.com,+221705472836,Dakar,Réclamation
+C00018,Sow,Awa,awa.sow18@gmail.com,+221738048729,Dakar,Premier contact
+C00019,Mbaye,Cheikh,cheikh.mbaye19@gmail.com,+221718053433,Dakar,Prospect
+C00020,Fall,Seydina,seydina.fall20@gmail.com,+221779341807,Kaolack,Relance commerciale
+C00021,Diallo,Seydina,seydina.diallo21@gmail.com,+221758317883,Touba,Premier contact
+C00022,Gueye,Mamadou,mamadou.gueye22@gmail.com,+221724621409,Ziguinchor,Relance commerciale
+C00023,Diop,Mariama,mariama.diop23@gmail.com,+221769532833,Saint-Louis,Commande validée
+C00024,Faye,Awa,awa.faye24@gmail.com,+221703824161,Touba,Premier contact
+C00025,Sow,Mamadou,mamadou.sow25@gmail.com,+221729259381,Thiès,Relance commerciale
+C00026,Sow,Cheikh,cheikh.sow26@gmail.com,+221741689473,Kaolack,Prospect
+C00027,Gueye,Khadija,khadija.gueye27@gmail.com,+221736054165,Ziguinchor,Client fidèle
+C00028,Diop,Cheikh,cheikh.diop28@gmail.com,+221756275350,Kaolack,Réclamation
+C00029,Ndiaye,Ibrahima,ibrahima.ndiaye29@gmail.com,+221722697021,Mbour,Réclamation
+C00030,Ndiaye,Mariama,mariama.ndiaye30@gmail.com,+221749823489,Ziguinchor,Relance commerciale
+C00031,Gueye,Ibrahima,ibrahima.gueye31@gmail.com,+221772581020,Mbour,Commande validée
+C00032,Sy,Astou,astou.sy32@gmail.com,+221708685944,Saint-Louis,Réclamation
+C00033,Sow,Seydina,seydina.sow33@gmail.com,+221788436747,Touba,Prospect
+C00034,Sow,Awa,awa.sow34@gmail.com,+221714701039,Ziguinchor,Commande validée
+C00035,Mbaye,Awa,awa.mbaye35@gmail.com,+221741654299,Dakar,Client fidèle
+C00036,Pouye,Awa,awa.pouye36@gmail.com,+221735351215,Kaolack,Ajout au panier
+C00037,Sarr,Fatou,fatou.sarr37@gmail.com,+221739472069,Touba,Réclamation
+C00038,Ndiaye,Khadija,khadija.ndiaye38@gmail.com,+221714702796,Dakar,Premier contact
+C00039,Diallo,Khadija,khadija.diallo39@gmail.com,+221755525488,Dakar,Ajout au panier
+C00040,Ba,Awa,awa.ba40@gmail.com,+221768145698,Kaolack,Client fidèle
+C00041,Sow,Mariama,mariama.sow41@gmail.com,+221702889882,Kaolack,Réclamation
+C00042,Faye,Seynabou,seynabou.faye42@gmail.com,+221777138458,Dakar,Relance commerciale
+C00043,Diop,Cheikh,cheikh.diop43@gmail.com,+221752495752,Saint-Louis,Premier contact
+C00044,Fall,Moussa,moussa.fall44@gmail.com,+221772680365,Thiès,Ajout au panier
+C00045,Diop,Fatou,fatou.diop45@gmail.com,+221776278435,Kaolack,Achat terminé
+C00046,Pouye,Moussa,moussa.pouye46@gmail.com,+221772508468,Kaolack,Réclamation
+C00047,Diallo,Seydina,seydina.diallo47@gmail.com,+221715513719,Thiès,Premier contact
+C00048,Ndiaye,Khadija,khadija.ndiaye48@gmail.com,+221731727961,Saint-Louis,Réclamation
+C00049,Faye,Mamadou,mamadou.faye49@gmail.com,+221789305422,Touba,Achat terminé
+C00050,Sy,Seynabou,seynabou.sy50@gmail.com,+221779095914,Thiès,Achat terminé
+C00051,Faye,Astou,astou.faye51@gmail.com,+221779713134,Touba,Ajout au panier
+C00052,Pouye,Ibrahima,ibrahima.pouye52@gmail.com,+221764047894,Kaolack,Prospect
+C00053,Ndiaye,Cheikh,cheikh.ndiaye53@gmail.com,+221704744281,Dakar,Premier contact
+C00054,Diallo,Khadija,khadija.diallo54@gmail.com,+221763674793,Mbour,Premier contact
+C00055,Sow,Moussa,moussa.sow55@gmail.com,+221722609772,Touba,Réclamation
+C00056,Diop,Moussa,moussa.diop56@gmail.com,+221759693961,Dakar,Commande validée
+C00057,Sow,Seydina,seydina.sow57@gmail.com,+221718936881,Thiès,Réclamation
+C00058,Sow,Mariama,mariama.sow58@gmail.com,+221732999221,Ziguinchor,Achat terminé
+C00059,Sow,Seynabou,seynabou.sow59@gmail.com,+221715660786,Thiès,Prospect
+C00060,Faye,Fatou,fatou.faye60@gmail.com,+221771292637,Kaolack,Client fidèle
+C00061,Diop,Moussa,moussa.diop61@gmail.com,+221783161758,Ziguinchor,Relance commerciale
+C00062,Diop,Fatou,fatou.diop62@gmail.com,+221717985201,Mbour,Prospect
+C00063,Faye,Seydina,seydina.faye63@gmail.com,+221774905299,Touba,Achat terminé
+C00064,Faye,Astou,astou.faye64@gmail.com,+221771315076,Kaolack,Commande validée
+C00065,Faye,Moussa,moussa.faye65@gmail.com,+221779249670,Thiès,Réclamation
+C00066,Diallo,Cheikh,cheikh.diallo66@gmail.com,+221721084853,Ziguinchor,Ajout au panier
+C00067,Faye,Cheikh,cheikh.faye67@gmail.com,+221726607318,Thiès,Achat terminé
+C00068,Fall,Khadija,khadija.fall68@gmail.com,+221742031723,Dakar,Achat terminé
+C00069,Gueye,Awa,awa.gueye69@gmail.com,+221756215294,Mbour,Relance commerciale
+C00070,Ndiaye,Astou,astou.ndiaye70@gmail.com,+221778306768,Mbour,Client fidèle
+C00071,Sow,Astou,astou.sow71@gmail.com,+221738117368,Dakar,Prospect
+C00072,Diallo,Astou,astou.diallo72@gmail.com,+221775528058,Touba,Achat terminé
+C00073,Ba,Astou,astou.ba73@gmail.com,+221752528347,Mbour,Ajout au panier
+C00074,Faye,Ibrahima,ibrahima.faye74@gmail.com,+221715056373,Mbour,Ajout au panier
+C00075,Ndiaye,Mamadou,mamadou.ndiaye75@gmail.com,+221762936276,Touba,Premier contact
+C00076,Pouye,Astou,astou.pouye76@gmail.com,+221784940244,Thiès,Ajout au panier
+C00077,Gueye,Cheikh,cheikh.gueye77@gmail.com,+221701233455,Dakar,Prospect
+C00078,Sow,Astou,astou.sow78@gmail.com,+221754050593,Touba,Relance commerciale
+C00079,Diallo,Seynabou,seynabou.diallo79@gmail.com,+221762399663,Ziguinchor,Réclamation
+C00080,Ba,Seydina,seydina.ba80@gmail.com,+221741689529,Dakar,Réclamation
+C00081,Sow,Mariama,mariama.sow81@gmail.com,+221752427953,Ziguinchor,Achat terminé
+C00082,Sow,Astou,astou.sow82@gmail.com,+221705134432,Mbour,Premier contact
+C00083,Sarr,Awa,awa.sarr83@gmail.com,+221764393614,Ziguinchor,Premier contact
+C00084,Ndiaye,Khadija,khadija.ndiaye84@gmail.com,+221768654460,Mbour,Relance commerciale
+C00085,Gueye,Cheikh,cheikh.gueye85@gmail.com,+221739455702,Touba,Relance commerciale
+C00086,Fall,Khadija,khadija.fall86@gmail.com,+221762020505,Kaolack,Ajout au panier
+C00087,Diop,Mamadou,mamadou.diop87@gmail.com,+221779960521,Touba,Ajout au panier
+C00088,Ndiaye,Awa,awa.ndiaye88@gmail.com,+221718605245,Kaolack,Achat terminé
+C00089,Ndiaye,Awa,awa.ndiaye89@gmail.com,+221753626892,Kaolack,Relance commerciale
+C00090,Diop,Seydina,seydina.diop90@gmail.com,+221741347000,Ziguinchor,Prospect
+C00091,Sy,Mamadou,mamadou.sy91@gmail.com,+221727182635,Ziguinchor,Prospect
+C00092,Ba,Awa,awa.ba92@gmail.com,+221745677902,Thiès,Achat terminé
+C00093,Diallo,Awa,awa.diallo93@gmail.com,+221732891230,Touba,Premier contact
+C00094,Ba,Khadija,khadija.ba94@gmail.com,+221701927948,Dakar,Achat terminé
+C00095,Ndiaye,Cheikh,cheikh.ndiaye95@gmail.com,+221737466302,Mbour,Relance commerciale
+C00096,Pouye,Seydina,seydina.pouye96@gmail.com,+221753762462,Thiès,Achat terminé
+C00097,Faye,Ibrahima,ibrahima.faye97@gmail.com,+221758623449,Thiès,Commande validée
+C00098,Sow,Ibrahima,ibrahima.sow98@gmail.com,+221789926846,Mbour,Premier contact
+C00099,Sarr,Mamadou,mamadou.sarr99@gmail.com,+221775466573,Mbour,Commande validée
+C00100,Diallo,Astou,astou.diallo100@gmail.com,+221763477620,Ziguinchor,Achat terminé
+C00101,Gueye,Fatou,fatou.gueye101@gmail.com,+221761406726,Saint-Louis,Prospect
+C00102,Diallo,Fatou,fatou.diallo102@gmail.com,+221703866421,Saint-Louis,Client fidèle
+C00103,Ba,Khadija,khadija.ba103@gmail.com,+221707311440,Mbour,Commande validée
+C00104,Sarr,Khadija,khadija.sarr104@gmail.com,+221767360812,Kaolack,Commande validée
+C00105,Sow,Ibrahima,ibrahima.sow105@gmail.com,+221724943645,Saint-Louis,Premier contact
+C00106,Faye,Seydina,seydina.faye106@gmail.com,+221768410572,Ziguinchor,Ajout au panier
+C00107,Ndiaye,Khadija,khadija.ndiaye107@gmail.com,+221719751944,Touba,Ajout au panier
+C00108,Diallo,Astou,astou.diallo108@gmail.com,+221776778484,Dakar,Réclamation
+C00109,Sy,Mariama,mariama.sy109@gmail.com,+221772892386,Saint-Louis,Ajout au panier
+C00110,Diop,Seydina,seydina.diop110@gmail.com,+221777902634,Dakar,Relance commerciale
+C00111,Faye,Ibrahima,ibrahima.faye111@gmail.com,+221789628983,Saint-Louis,Client fidèle
+C00112,Diallo,Mamadou,mamadou.diallo112@gmail.com,+221757955286,Dakar,Relance commerciale
+C00113,Pouye,Cheikh,cheikh.pouye113@gmail.com,+221745118612,Saint-Louis,Achat terminé
+C00114,Sow,Astou,astou.sow114@gmail.com,+221745442356,Mbour,Réclamation
+C00115,Sarr,Astou,astou.sarr115@gmail.com,+221722677189,Touba,Premier contact
+C00116,Fall,Ibrahima,ibrahima.fall116@gmail.com,+221789945655,Ziguinchor,Achat terminé
+C00117,Pouye,Mariama,mariama.pouye117@gmail.com,+221714478979,Touba,Commande validée
+C00118,Ndiaye,Ibrahima,ibrahima.ndiaye118@gmail.com,+221761147815,Dakar,Premier contact
+C00119,Sy,Fatou,fatou.sy119@gmail.com,+221764869088,Dakar,Réclamation
+C00120,Mbaye,Mamadou,mamadou.mbaye120@gmail.com,+221724160748,Thiès,Premier contact
+C00121,Gueye,Moussa,moussa.gueye121@gmail.com,+221746983102,Kaolack,Commande validée
+C00122,Diop,Cheikh,cheikh.diop122@gmail.com,+221711876044,Dakar,Ajout au panier
+C00123,Ba,Astou,astou.ba123@gmail.com,+221756254360,Mbour,Réclamation
+C00124,Ba,Khadija,khadija.ba124@gmail.com,+221741150247,Touba,Premier contact
+C00125,Mbaye,Seydina,seydina.mbaye125@gmail.com,+221741113765,Mbour,Relance commerciale
+C00126,Faye,Mamadou,mamadou.faye126@gmail.com,+221739098803,Mbour,Premier contact
+C00127,Gueye,Mariama,mariama.gueye127@gmail.com,+221718503923,Thiès,Prospect
+C00128,Sy,Awa,awa.sy128@gmail.com,+221721332387,Thiès,Relance commerciale
+C00129,Ndiaye,Khadija,khadija.ndiaye129@gmail.com,+221769993038,Touba,Achat terminé
+C00130,Sow,Fatou,fatou.sow130@gmail.com,+221729435411,Ziguinchor,Commande validée
+C00131,Mbaye,Fatou,fatou.mbaye131@gmail.com,+221736034721,Thiès,Premier contact
+C00132,Gueye,Mamadou,mamadou.gueye132@gmail.com,+221779229381,Thiès,Relance commerciale
+C00133,Diop,Mariama,mariama.diop133@gmail.com,+221738073581,Kaolack,Achat terminé
+C00134,Pouye,Seynabou,seynabou.pouye134@gmail.com,+221708346078,Kaolack,Réclamation
+C00135,Mbaye,Mamadou,mamadou.mbaye135@gmail.com,+221701004733,Saint-Louis,Relance commerciale
+C00136,Pouye,Cheikh,cheikh.pouye136@gmail.com,+221728288752,Mbour,Relance commerciale
+C00137,Mbaye,Awa,awa.mbaye137@gmail.com,+221719756771,Ziguinchor,Ajout au panier
+C00138,Mbaye,Astou,astou.mbaye138@gmail.com,+221788781712,Saint-Louis,Premier contact
+C00139,Diallo,Mamadou,mamadou.diallo139@gmail.com,+221769204185,Dakar,Ajout au panier
+C00140,Diop,Fatou,fatou.diop140@gmail.com,+221778151012,Saint-Louis,Commande validée
+C00141,Fall,Awa,awa.fall141@gmail.com,+221761596576,Dakar,Ajout au panier
+C00142,Diallo,Moussa,moussa.diallo142@gmail.com,+221778171531,Saint-Louis,Client fidèle
+C00143,Sy,Cheikh,cheikh.sy143@gmail.com,+221769342755,Ziguinchor,Commande validée
+C00144,Ba,Astou,astou.ba144@gmail.com,+221724341243,Ziguinchor,Réclamation
+C00145,Mbaye,Astou,astou.mbaye145@gmail.com,+221705254018,Touba,Commande validée
+C00146,Pouye,Khadija,khadija.pouye146@gmail.com,+221788831189,Kaolack,Commande validée
+C00147,Sy,Astou,astou.sy147@gmail.com,+221757717412,Saint-Louis,Premier contact
+C00148,Fall,Seydina,seydina.fall148@gmail.com,+221739750216,Mbour,Relance commerciale
+C00149,Ba,Mariama,mariama.ba149@gmail.com,+221753368322,Mbour,Réclamation
+C00150,Mbaye,Mariama,mariama.mbaye150@gmail.com,+221773705188,Saint-Louis,Achat terminé
+C00151,Ndiaye,Mamadou,mamadou.ndiaye151@gmail.com,+221747531751,Mbour,Réclamation
+C00152,Sarr,Mariama,mariama.sarr152@gmail.com,+221756992772,Kaolack,Commande validée
+C00153,Gueye,Moussa,moussa.gueye153@gmail.com,+221732580138,Thiès,Prospect
+C00154,Ndiaye,Moussa,moussa.ndiaye154@gmail.com,+221771836938,Ziguinchor,Commande validée
+C00155,Fall,Astou,astou.fall155@gmail.com,+221771045209,Touba,Commande validée
+C00156,Sy,Seydina,seydina.sy156@gmail.com,+221759044485,Touba,Premier contact
+C00157,Ba,Seynabou,seynabou.ba157@gmail.com,+221737311298,Mbour,Client fidèle
+C00158,Diop,Cheikh,cheikh.diop158@gmail.com,+221757588178,Mbour,Premier contact
+C00159,Ndiaye,Khadija,khadija.ndiaye159@gmail.com,+221754206048,Saint-Louis,Réclamation
+C00160,Sarr,Cheikh,cheikh.sarr160@gmail.com,+221717622271,Saint-Louis,Ajout au panier
+C00161,Fall,Astou,astou.fall161@gmail.com,+221716463055,Kaolack,Commande validée
+C00162,Sarr,Moussa,moussa.sarr162@gmail.com,+221783542441,Thiès,Client fidèle
+C00163,Ndiaye,Khadija,khadija.ndiaye163@gmail.com,+221745567833,Saint-Louis,Ajout au panier
+C00164,Fall,Ibrahima,ibrahima.fall164@gmail.com,+221747045449,Dakar,Prospect
+C00165,Diallo,Moussa,moussa.diallo165@gmail.com,+221745584194,Touba,Client fidèle
+C00166,Faye,Seydina,seydina.faye166@gmail.com,+221788461288,Kaolack,Relance commerciale
+C00167,Ndiaye,Mariama,mariama.ndiaye167@gmail.com,+221716880162,Ziguinchor,Achat terminé
+C00168,Sow,Khadija,khadija.sow168@gmail.com,+221725637861,Touba,Prospect
+C00169,Ba,Khadija,khadija.ba169@gmail.com,+221771977504,Kaolack,Commande validée
+C00170,Pouye,Seynabou,seynabou.pouye170@gmail.com,+221748620918,Dakar,Relance commerciale
+C00171,Mbaye,Seynabou,seynabou.mbaye171@gmail.com,+221741231028,Touba,Premier contact
+C00172,Faye,Mamadou,mamadou.faye172@gmail.com,+221767101990,Saint-Louis,Achat terminé
+C00173,Gueye,Astou,astou.gueye173@gmail.com,+221759939431,Mbour,Ajout au panier
+C00174,Faye,Awa,awa.faye174@gmail.com,+221763280767,Kaolack,Premier contact
+C00175,Gueye,Seynabou,seynabou.gueye175@gmail.com,+221749342777,Thiès,Relance commerciale
+C00176,Diallo,Fatou,fatou.diallo176@gmail.com,+221718347644,Dakar,Achat terminé
+C00177,Fall,Mariama,mariama.fall177@gmail.com,+221757726311,Ziguinchor,Premier contact
+C00178,Fall,Seynabou,seynabou.fall178@gmail.com,+221741318788,Dakar,Relance commerciale
+C00179,Fall,Awa,awa.fall179@gmail.com,+221722430353,Saint-Louis,Achat terminé
+C00180,Sarr,Cheikh,cheikh.sarr180@gmail.com,+221775452177,Mbour,Prospect
+C00181,Diop,Khadija,khadija.diop181@gmail.com,+221759061922,Mbour,Réclamation
+C00182,Ndiaye,Cheikh,cheikh.ndiaye182@gmail.com,+221707442241,Mbour,Client fidèle
+C00183,Sy,Khadija,khadija.sy183@gmail.com,+221735819244,Touba,Achat terminé
+C00184,Gueye,Moussa,moussa.gueye184@gmail.com,+221778149438,Touba,Réclamation
+C00185,Sy,Astou,astou.sy185@gmail.com,+221708066101,Ziguinchor,Premier contact
+C00186,Fall,Seydina,seydina.fall186@gmail.com,+221714596153,Kaolack,Achat terminé
+C00187,Ba,Astou,astou.ba187@gmail.com,+221759847244,Kaolack,Prospect
+C00188,Faye,Mariama,mariama.faye188@gmail.com,+221745442284,Ziguinchor,Client fidèle
+C00189,Gueye,Seynabou,seynabou.gueye189@gmail.com,+221705567717,Dakar,Commande validée
+C00190,Sarr,Moussa,moussa.sarr190@gmail.com,+221739266731,Ziguinchor,Prospect
+C00191,Pouye,Seydina,seydina.pouye191@gmail.com,+221701987907,Touba,Ajout au panier
+C00192,Sy,Ibrahima,ibrahima.sy192@gmail.com,+221729701159,Saint-Louis,Réclamation
+C00193,Sy,Moussa,moussa.sy193@gmail.com,+221729163848,Touba,Relance commerciale
+C00194,Ba,Mariama,mariama.ba194@gmail.com,+221704549033,Touba,Achat terminé
+C00195,Sarr,Ibrahima,ibrahima.sarr195@gmail.com,+221707820248,Kaolack,Ajout au panier
+C00196,Faye,Cheikh,cheikh.faye196@gmail.com,+221744613709,Touba,Relance commerciale
+C00197,Diallo,Khadija,khadija.diallo197@gmail.com,+221752237370,Ziguinchor,Commande validée
+C00198,Pouye,Mariama,mariama.pouye198@gmail.com,+221774127065,Touba,Relance commerciale
+C00199,Sarr,Khadija,khadija.sarr199@gmail.com,+221707719664,Kaolack,Premier contact
+C00200,Faye,Ibrahima,ibrahima.faye200@gmail.com,+221742465250,Touba,Premier contact
+C00201,Ba,Mamadou,mamadou.ba201@gmail.com,+221728010116,Saint-Louis,Achat terminé
+C00202,Pouye,Mariama,mariama.pouye202@gmail.com,+221787795636,Ziguinchor,Achat terminé
+C00203,Ndiaye,Khadija,khadija.ndiaye203@gmail.com,+221736607375,Mbour,Premier contact
+C00204,Sow,Mariama,mariama.sow204@gmail.com,+221759040518,Thiès,Achat terminé
+C00205,Gueye,Seydina,seydina.gueye205@gmail.com,+221774483431,Dakar,Premier contact
+C00206,Diallo,Cheikh,cheikh.diallo206@gmail.com,+221766056662,Thiès,Ajout au panier
+C00207,Sarr,Awa,awa.sarr207@gmail.com,+221752987693,Mbour,Relance commerciale
+C00208,Faye,Khadija,khadija.faye208@gmail.com,+221703873119,Kaolack,Client fidèle
+C00209,Sarr,Astou,astou.sarr209@gmail.com,+221753053001,Mbour,Premier contact
+C00210,Faye,Seynabou,seynabou.faye210@gmail.com,+221721395887,Mbour,Réclamation
+C00211,Pouye,Awa,awa.pouye211@gmail.com,+221744114087,Dakar,Ajout au panier
+C00212,Fall,Ibrahima,ibrahima.fall212@gmail.com,+221742014245,Mbour,Ajout au panier
+C00213,Diop,Fatou,fatou.diop213@gmail.com,+221721951581,Mbour,Prospect
+C00214,Ndiaye,Ibrahima,ibrahima.ndiaye214@gmail.com,+221754576918,Touba,Relance commerciale
+C00215,Fall,Cheikh,cheikh.fall215@gmail.com,+221747970114,Dakar,Ajout au panier
+C00216,Pouye,Seynabou,seynabou.pouye216@gmail.com,+221763128982,Kaolack,Commande validée
+C00217,Sow,Mariama,mariama.sow217@gmail.com,+221704798019,Kaolack,Premier contact
+C00218,Sarr,Cheikh,cheikh.sarr218@gmail.com,+221761460337,Mbour,Réclamation
+C00219,Ba,Seydina,seydina.ba219@gmail.com,+221763653605,Saint-Louis,Client fidèle
+C00220,Sarr,Awa,awa.sarr220@gmail.com,+221761421971,Saint-Louis,Ajout au panier
+C00221,Mbaye,Moussa,moussa.mbaye221@gmail.com,+221765865277,Ziguinchor,Premier contact
+C00222,Ndiaye,Astou,astou.ndiaye222@gmail.com,+221745324057,Dakar,Achat terminé
+C00223,Ndiaye,Astou,astou.ndiaye223@gmail.com,+221777400273,Saint-Louis,Commande validée
+C00224,Fall,Khadija,khadija.fall224@gmail.com,+221709839355,Mbour,Prospect
+C00225,Diallo,Mariama,mariama.diallo225@gmail.com,+221735524599,Mbour,Relance commerciale
+C00226,Diop,Khadija,khadija.diop226@gmail.com,+221786643915,Ziguinchor,Prospect
+C00227,Faye,Awa,awa.faye227@gmail.com,+221709606132,Kaolack,Commande validée
+C00228,Sy,Cheikh,cheikh.sy228@gmail.com,+221754164043,Mbour,Client fidèle
+C00229,Ba,Khadija,khadija.ba229@gmail.com,+221742445102,Mbour,Commande validée
+C00230,Gueye,Seynabou,seynabou.gueye230@gmail.com,+221748861837,Ziguinchor,Commande validée
+C00231,Diop,Mamadou,mamadou.diop231@gmail.com,+221789118151,Touba,Client fidèle
+C00232,Sy,Mamadou,mamadou.sy232@gmail.com,+221725549835,Mbour,Achat terminé
+C00233,Ndiaye,Fatou,fatou.ndiaye233@gmail.com,+221721926921,Ziguinchor,Commande validée
+C00234,Faye,Fatou,fatou.faye234@gmail.com,+221747476314,Touba,Premier contact
+C00235,Diop,Awa,awa.diop235@gmail.com,+221742908924,Touba,Premier contact
+C00236,Gueye,Seynabou,seynabou.gueye236@gmail.com,+221769360610,Touba,Achat terminé
+C00237,Faye,Ibrahima,ibrahima.faye237@gmail.com,+221786595157,Kaolack,Réclamation
+C00238,Diallo,Astou,astou.diallo238@gmail.com,+221751766136,Touba,Client fidèle
+C00239,Ba,Khadija,khadija.ba239@gmail.com,+221745588204,Saint-Louis,Réclamation
+C00240,Fall,Mariama,mariama.fall240@gmail.com,+221727757125,Touba,Réclamation
+C00241,Fall,Mamadou,mamadou.fall241@gmail.com,+221785100157,Dakar,Relance commerciale
+C00242,Ba,Fatou,fatou.ba242@gmail.com,+221786886802,Ziguinchor,Prospect
+C00243,Diop,Fatou,fatou.diop243@gmail.com,+221709255170,Saint-Louis,Ajout au panier
+C00244,Sarr,Moussa,moussa.sarr244@gmail.com,+221761632412,Thiès,Ajout au panier
+C00245,Faye,Ibrahima,ibrahima.faye245@gmail.com,+221728939480,Mbour,Achat terminé
+C00246,Gueye,Mariama,mariama.gueye246@gmail.com,+221702697385,Ziguinchor,Premier contact
+C00247,Diop,Seynabou,seynabou.diop247@gmail.com,+221747733397,Thiès,Achat terminé
+C00248,Fall,Seynabou,seynabou.fall248@gmail.com,+221715524610,Saint-Louis,Relance commerciale
+C00249,Diop,Khadija,khadija.diop249@gmail.com,+221738667370,Ziguinchor,Relance commerciale
+C00250,Ndiaye,Astou,astou.ndiaye250@gmail.com,+221759277443,Kaolack,Prospect
+C00251,Faye,Mamadou,mamadou.faye251@gmail.com,+221753286335,Saint-Louis,Prospect
+C00252,Mbaye,Fatou,fatou.mbaye252@gmail.com,+221786611484,Saint-Louis,Achat terminé
+C00253,Diallo,Khadija,khadija.diallo253@gmail.com,+221775592880,Kaolack,Client fidèle
+C00254,Mbaye,Khadija,khadija.mbaye254@gmail.com,+221755159369,Saint-Louis,Premier contact
+C00255,Fall,Seydina,seydina.fall255@gmail.com,+221748188595,Touba,Commande validée
+C00256,Pouye,Awa,awa.pouye256@gmail.com,+221717114166,Thiès,Prospect
+C00257,Diop,Khadija,khadija.diop257@gmail.com,+221782713419,Mbour,Client fidèle
+C00258,Fall,Mariama,mariama.fall258@gmail.com,+221728943054,Kaolack,Réclamation
+C00259,Faye,Cheikh,cheikh.faye259@gmail.com,+221713985468,Touba,Commande validée
+C00260,Faye,Mariama,mariama.faye260@gmail.com,+221741475894,Dakar,Prospect
+C00261,Gueye,Moussa,moussa.gueye261@gmail.com,+221704924017,Ziguinchor,Achat terminé
+C00262,Diop,Awa,awa.diop262@gmail.com,+221768387102,Dakar,Commande validée
+C00263,Sarr,Khadija,khadija.sarr263@gmail.com,+221767183788,Kaolack,Premier contact
+C00264,Mbaye,Mariama,mariama.mbaye264@gmail.com,+221785545532,Ziguinchor,Achat terminé
+C00265,Ba,Mariama,mariama.ba265@gmail.com,+221708526666,Dakar,Commande validée
+C00266,Sarr,Khadija,khadija.sarr266@gmail.com,+221746295748,Touba,Réclamation
+C00267,Sy,Mariama,mariama.sy267@gmail.com,+221765908900,Kaolack,Prospect
+C00268,Sarr,Seynabou,seynabou.sarr268@gmail.com,+221703734696,Thiès,Prospect
+C00269,Ba,Khadija,khadija.ba269@gmail.com,+221748408959,Saint-Louis,Commande validée
+C00270,Mbaye,Fatou,fatou.mbaye270@gmail.com,+221772381241,Mbour,Prospect
+C00271,Gueye,Moussa,moussa.gueye271@gmail.com,+221742461438,Dakar,Réclamation
+C00272,Diop,Cheikh,cheikh.diop272@gmail.com,+221753444333,Kaolack,Client fidèle
+C00273,Diop,Seynabou,seynabou.diop273@gmail.com,+221718096672,Saint-Louis,Ajout au panier
+C00274,Pouye,Moussa,moussa.pouye274@gmail.com,+221728549080,Dakar,Ajout au panier
+C00275,Ba,Khadija,khadija.ba275@gmail.com,+221741009438,Kaolack,Commande validée
+C00276,Mbaye,Cheikh,cheikh.mbaye276@gmail.com,+221749686471,Saint-Louis,Ajout au panier
+C00277,Gueye,Fatou,fatou.gueye277@gmail.com,+221756154583,Saint-Louis,Commande validée
+C00278,Ba,Cheikh,cheikh.ba278@gmail.com,+221738007053,Ziguinchor,Client fidèle
+C00279,Diallo,Seynabou,seynabou.diallo279@gmail.com,+221744197827,Mbour,Commande validée
+C00280,Ba,Mamadou,mamadou.ba280@gmail.com,+221786365464,Thiès,Premier contact
+C00281,Mbaye,Awa,awa.mbaye281@gmail.com,+221772408302,Touba,Premier contact
+C00282,Sow,Cheikh,cheikh.sow282@gmail.com,+221722561809,Thiès,Achat terminé
+C00283,Gueye,Astou,astou.gueye283@gmail.com,+221727383278,Saint-Louis,Prospect
+C00284,Faye,Cheikh,cheikh.faye284@gmail.com,+221713684372,Touba,Prospect
+C00285,Mbaye,Moussa,moussa.mbaye285@gmail.com,+221777602208,Touba,Prospect
+C00286,Mbaye,Awa,awa.mbaye286@gmail.com,+221742505356,Touba,Réclamation
+C00287,Diop,Fatou,fatou.diop287@gmail.com,+221753669355,Touba,Client fidèle
+C00288,Sow,Mamadou,mamadou.sow288@gmail.com,+221763297289,Dakar,Réclamation
+C00289,Ba,Seydina,seydina.ba289@gmail.com,+221702150520,Saint-Louis,Ajout au panier
+C00290,Gueye,Awa,awa.gueye290@gmail.com,+221769501275,Kaolack,Ajout au panier
+C00291,Sow,Seynabou,seynabou.sow291@gmail.com,+221749327463,Ziguinchor,Achat terminé
+C00292,Faye,Seydina,seydina.faye292@gmail.com,+221714217004,Mbour,Client fidèle
+C00293,Sow,Astou,astou.sow293@gmail.com,+221756776752,Kaolack,Premier contact
+C00294,Mbaye,Fatou,fatou.mbaye294@gmail.com,+221769513186,Ziguinchor,Relance commerciale
+C00295,Ndiaye,Ibrahima,ibrahima.ndiaye295@gmail.com,+221759625450,Saint-Louis,Relance commerciale
+C00296,Faye,Astou,astou.faye296@gmail.com,+221715951265,Ziguinchor,Réclamation
+C00297,Fall,Ibrahima,ibrahima.fall297@gmail.com,+221744383509,Kaolack,Ajout au panier
+C00298,Ndiaye,Cheikh,cheikh.ndiaye298@gmail.com,+221775544601,Ziguinchor,Client fidèle
+C00299,Pouye,Cheikh,cheikh.pouye299@gmail.com,+221788609860,Mbour,Ajout au panier
+C00300,Sow,Seydina,seydina.sow300@gmail.com,+221716804752,Saint-Louis,Réclamation
+C00301,Diallo,Seydina,seydina.diallo301@gmail.com,+221705514257,Touba,Commande validée
+C00302,Faye,Fatou,fatou.faye302@gmail.com,+221717457698,Touba,Prospect
+C00303,Pouye,Khadija,khadija.pouye303@gmail.com,+221745276529,Mbour,Achat terminé
+C00304,Ba,Seynabou,seynabou.ba304@gmail.com,+221749977766,Saint-Louis,Ajout au panier
+C00305,Fall,Khadija,khadija.fall305@gmail.com,+221701276544,Kaolack,Premier contact
+C00306,Diallo,Awa,awa.diallo306@gmail.com,+221755621021,Dakar,Prospect
+C00307,Ndiaye,Seydina,seydina.ndiaye307@gmail.com,+221767100730,Saint-Louis,Réclamation
+C00308,Ba,Seynabou,seynabou.ba308@gmail.com,+221701942216,Kaolack,Relance commerciale
+C00309,Fall,Seynabou,seynabou.fall309@gmail.com,+221715637478,Mbour,Client fidèle
+C00310,Ba,Khadija,khadija.ba310@gmail.com,+221751789035,Touba,Prospect
+C00311,Diop,Astou,astou.diop311@gmail.com,+221757209948,Thiès,Client fidèle
+C00312,Sarr,Awa,awa.sarr312@gmail.com,+221785577503,Saint-Louis,Commande validée
+C00313,Sow,Khadija,khadija.sow313@gmail.com,+221757517908,Saint-Louis,Relance commerciale
+C00314,Diallo,Mamadou,mamadou.diallo314@gmail.com,+221761590027,Saint-Louis,Client fidèle
+C00315,Pouye,Astou,astou.pouye315@gmail.com,+221758009288,Ziguinchor,Réclamation
+C00316,Ndiaye,Astou,astou.ndiaye316@gmail.com,+221754616886,Ziguinchor,Relance commerciale
+C00317,Sarr,Mamadou,mamadou.sarr317@gmail.com,+221745275714,Saint-Louis,Relance commerciale
+C00318,Sarr,Khadija,khadija.sarr318@gmail.com,+221734926093,Saint-Louis,Premier contact
+C00319,Diop,Mariama,mariama.diop319@gmail.com,+221705049509,Mbour,Client fidèle
+C00320,Fall,Moussa,moussa.fall320@gmail.com,+221778928409,Touba,Premier contact
+C00321,Ba,Cheikh,cheikh.ba321@gmail.com,+221723993517,Touba,Réclamation
+C00322,Sow,Seynabou,seynabou.sow322@gmail.com,+221765697666,Saint-Louis,Commande validée
+C00323,Mbaye,Moussa,moussa.mbaye323@gmail.com,+221788831176,Mbour,Client fidèle
+C00324,Diop,Seynabou,seynabou.diop324@gmail.com,+221735091296,Dakar,Relance commerciale
+C00325,Diallo,Khadija,khadija.diallo325@gmail.com,+221752112639,Kaolack,Commande validée
+C00326,Sow,Fatou,fatou.sow326@gmail.com,+221768330520,Thiès,Prospect
+C00327,Sarr,Seydina,seydina.sarr327@gmail.com,+221783364736,Mbour,Réclamation
+C00328,Diop,Mamadou,mamadou.diop328@gmail.com,+221762716552,Thiès,Relance commerciale
+C00329,Ndiaye,Moussa,moussa.ndiaye329@gmail.com,+221707748543,Mbour,Réclamation
+C00330,Diop,Seynabou,seynabou.diop330@gmail.com,+221763451849,Saint-Louis,Ajout au panier
+C00331,Sarr,Fatou,fatou.sarr331@gmail.com,+221718862788,Thiès,Client fidèle
+C00332,Sow,Mamadou,mamadou.sow332@gmail.com,+221781912872,Kaolack,Prospect
+C00333,Diop,Astou,astou.diop333@gmail.com,+221774438779,Kaolack,Premier contact
+C00334,Ndiaye,Khadija,khadija.ndiaye334@gmail.com,+221704707402,Ziguinchor,Commande validée
+C00335,Sarr,Astou,astou.sarr335@gmail.com,+221715387893,Touba,Commande validée
+C00336,Fall,Seynabou,seynabou.fall336@gmail.com,+221743963797,Thiès,Premier contact
+C00337,Ba,Mariama,mariama.ba337@gmail.com,+221775368645,Mbour,Ajout au panier
+C00338,Pouye,Seydina,seydina.pouye338@gmail.com,+221754256358,Mbour,Relance commerciale
+C00339,Sy,Seydina,seydina.sy339@gmail.com,+221713309009,Dakar,Premier contact
+C00340,Ba,Astou,astou.ba340@gmail.com,+221738473152,Touba,Client fidèle
+C00341,Faye,Ibrahima,ibrahima.faye341@gmail.com,+221726914974,Thiès,Ajout au panier
+C00342,Faye,Ibrahima,ibrahima.faye342@gmail.com,+221776694689,Mbour,Premier contact
+C00343,Sarr,Cheikh,cheikh.sarr343@gmail.com,+221702423522,Thiès,Relance commerciale
+C00344,Diop,Astou,astou.diop344@gmail.com,+221765178218,Saint-Louis,Premier contact
+C00345,Sarr,Cheikh,cheikh.sarr345@gmail.com,+221717726881,Mbour,Achat terminé
+C00346,Diop,Awa,awa.diop346@gmail.com,+221751407432,Touba,Relance commerciale
+C00347,Sow,Ibrahima,ibrahima.sow347@gmail.com,+221758231875,Dakar,Réclamation
+C00348,Sy,Mariama,mariama.sy348@gmail.com,+221712759295,Thiès,Client fidèle
+C00349,Ndiaye,Mamadou,mamadou.ndiaye349@gmail.com,+221762241412,Kaolack,Premier contact
+C00350,Faye,Awa,awa.faye350@gmail.com,+221704759976,Dakar,Premier contact
+C00351,Pouye,Mariama,mariama.pouye351@gmail.com,+221771649037,Touba,Prospect
+C00352,Diop,Khadija,khadija.diop352@gmail.com,+221769623040,Saint-Louis,Achat terminé
+C00353,Pouye,Mariama,mariama.pouye353@gmail.com,+221739738272,Touba,Commande validée
+C00354,Gueye,Fatou,fatou.gueye354@gmail.com,+221703870817,Kaolack,Achat terminé
+C00355,Diallo,Ibrahima,ibrahima.diallo355@gmail.com,+221749633846,Saint-Louis,Ajout au panier
+C00356,Mbaye,Seynabou,seynabou.mbaye356@gmail.com,+221764018845,Mbour,Premier contact
+C00357,Fall,Mariama,mariama.fall357@gmail.com,+221702923178,Ziguinchor,Client fidèle
+C00358,Gueye,Seynabou,seynabou.gueye358@gmail.com,+221762645331,Saint-Louis,Premier contact
+C00359,Pouye,Mariama,mariama.pouye359@gmail.com,+221747927481,Dakar,Réclamation
+C00360,Faye,Cheikh,cheikh.faye360@gmail.com,+221768891217,Thiès,Ajout au panier
+C00361,Mbaye,Mariama,mariama.mbaye361@gmail.com,+221775193731,Dakar,Commande validée
+C00362,Diop,Fatou,fatou.diop362@gmail.com,+221728374479,Touba,Relance commerciale
+C00363,Ndiaye,Seydina,seydina.ndiaye363@gmail.com,+221766091535,Touba,Achat terminé
+C00364,Sy,Mariama,mariama.sy364@gmail.com,+221734654908,Ziguinchor,Premier contact
+C00365,Sy,Khadija,khadija.sy365@gmail.com,+221754125921,Ziguinchor,Premier contact
+C00366,Faye,Seydina,seydina.faye366@gmail.com,+221789023010,Mbour,Client fidèle
+C00367,Sarr,Ibrahima,ibrahima.sarr367@gmail.com,+221781955389,Thiès,Réclamation
+C00368,Diop,Awa,awa.diop368@gmail.com,+221718980879,Saint-Louis,Prospect
+C00369,Fall,Fatou,fatou.fall369@gmail.com,+221729525444,Dakar,Commande validée
+C00370,Gueye,Moussa,moussa.gueye370@gmail.com,+221744709397,Dakar,Commande validée
+C00371,Ndiaye,Awa,awa.ndiaye371@gmail.com,+221777624264,Ziguinchor,Relance commerciale
+C00372,Pouye,Ibrahima,ibrahima.pouye372@gmail.com,+221726009499,Thiès,Premier contact
+C00373,Fall,Astou,astou.fall373@gmail.com,+221735610965,Mbour,Client fidèle
+C00374,Sarr,Seynabou,seynabou.sarr374@gmail.com,+221727385752,Touba,Ajout au panier
+C00375,Sy,Seydina,seydina.sy375@gmail.com,+221769422017,Mbour,Premier contact
+C00376,Ba,Astou,astou.ba376@gmail.com,+221704792272,Ziguinchor,Premier contact
+C00377,Sy,Moussa,moussa.sy377@gmail.com,+221748361227,Dakar,Achat terminé
+C00378,Mbaye,Mariama,mariama.mbaye378@gmail.com,+221753975314,Dakar,Réclamation
+C00379,Mbaye,Mamadou,mamadou.mbaye379@gmail.com,+221731570218,Kaolack,Prospect
+C00380,Sarr,Fatou,fatou.sarr380@gmail.com,+221703350709,Touba,Commande validée
+C00381,Pouye,Awa,awa.pouye381@gmail.com,+221729169814,Dakar,Client fidèle
+C00382,Diallo,Khadija,khadija.diallo382@gmail.com,+221714497436,Ziguinchor,Relance commerciale
+C00383,Sarr,Cheikh,cheikh.sarr383@gmail.com,+221758153921,Ziguinchor,Relance commerciale
+C00384,Pouye,Seydina,seydina.pouye384@gmail.com,+221782620039,Mbour,Ajout au panier
+C00385,Diallo,Seydina,seydina.diallo385@gmail.com,+221724070932,Ziguinchor,Premier contact
+C00386,Sow,Seydina,seydina.sow386@gmail.com,+221771754594,Saint-Louis,Prospect
+C00387,Diallo,Astou,astou.diallo387@gmail.com,+221733531762,Saint-Louis,Commande validée
+C00388,Faye,Cheikh,cheikh.faye388@gmail.com,+221774222112,Dakar,Client fidèle
+C00389,Sy,Ibrahima,ibrahima.sy389@gmail.com,+221753257176,Dakar,Prospect
+C00390,Sow,Mamadou,mamadou.sow390@gmail.com,+221757772249,Thiès,Commande validée
+C00391,Sy,Khadija,khadija.sy391@gmail.com,+221757948795,Kaolack,Prospect
+C00392,Sarr,Seynabou,seynabou.sarr392@gmail.com,+221756699669,Dakar,Réclamation
+C00393,Faye,Astou,astou.faye393@gmail.com,+221706820724,Kaolack,Premier contact
+C00394,Ndiaye,Moussa,moussa.ndiaye394@gmail.com,+221775745800,Touba,Relance commerciale
+C00395,Ba,Seynabou,seynabou.ba395@gmail.com,+221755935828,Touba,Réclamation
+C00396,Ba,Khadija,khadija.ba396@gmail.com,+221703006494,Ziguinchor,Prospect
+C00397,Pouye,Cheikh,cheikh.pouye397@gmail.com,+221782507855,Saint-Louis,Commande validée
+C00398,Sy,Mariama,mariama.sy398@gmail.com,+221709540402,Kaolack,Réclamation
+C00399,Diop,Cheikh,cheikh.diop399@gmail.com,+221717605572,Ziguinchor,Commande validée
+C00400,Gueye,Awa,awa.gueye400@gmail.com,+221739769460,Thiès,Ajout au panier
+C00401,Faye,Seydina,seydina.faye401@gmail.com,+221713395881,Touba,Commande validée
+C00402,Fall,Astou,astou.fall402@gmail.com,+221731437447,Kaolack,Premier contact
+C00403,Diop,Seynabou,seynabou.diop403@gmail.com,+221749179075,Saint-Louis,Commande validée
+C00404,Diop,Seydina,seydina.diop404@gmail.com,+221705673748,Thiès,Relance commerciale
+C00405,Ba,Cheikh,cheikh.ba405@gmail.com,+221757852108,Thiès,Ajout au panier
+C00406,Faye,Fatou,fatou.faye406@gmail.com,+221712771688,Saint-Louis,Achat terminé
+C00407,Diop,Ibrahima,ibrahima.diop407@gmail.com,+221757950245,Thiès,Prospect
+C00408,Mbaye,Ibrahima,ibrahima.mbaye408@gmail.com,+221721774085,Ziguinchor,Premier contact
+C00409,Fall,Khadija,khadija.fall409@gmail.com,+221783528969,Ziguinchor,Relance commerciale
+C00410,Diop,Seydina,seydina.diop410@gmail.com,+221788733204,Dakar,Commande validée
+C00411,Sow,Cheikh,cheikh.sow411@gmail.com,+221758127759,Mbour,Premier contact
+C00412,Sarr,Ibrahima,ibrahima.sarr412@gmail.com,+221772049015,Thiès,Réclamation
+C00413,Ba,Seynabou,seynabou.ba413@gmail.com,+221772980487,Ziguinchor,Réclamation
+C00414,Diop,Mamadou,mamadou.diop414@gmail.com,+221701430598,Saint-Louis,Achat terminé
+C00415,Mbaye,Moussa,moussa.mbaye415@gmail.com,+221738062208,Kaolack,Réclamation
+C00416,Sow,Awa,awa.sow416@gmail.com,+221715848440,Dakar,Prospect
+C00417,Ndiaye,Astou,astou.ndiaye417@gmail.com,+221731074840,Mbour,Relance commerciale
+C00418,Sarr,Seynabou,seynabou.sarr418@gmail.com,+221771578891,Ziguinchor,Ajout au panier
+C00419,Sarr,Khadija,khadija.sarr419@gmail.com,+221713950883,Mbour,Achat terminé
+C00420,Sow,Khadija,khadija.sow420@gmail.com,+221768695740,Thiès,Prospect
+C00421,Sow,Seynabou,seynabou.sow421@gmail.com,+221712104953,Ziguinchor,Ajout au panier
+C00422,Sow,Mariama,mariama.sow422@gmail.com,+221735998823,Ziguinchor,Commande validée
+C00423,Diop,Khadija,khadija.diop423@gmail.com,+221721459016,Ziguinchor,Réclamation
+C00424,Fall,Astou,astou.fall424@gmail.com,+221763145401,Touba,Réclamation
+C00425,Diallo,Astou,astou.diallo425@gmail.com,+221734616671,Dakar,Premier contact
+C00426,Diop,Mamadou,mamadou.diop426@gmail.com,+221779100284,Mbour,Relance commerciale
+C00427,Ndiaye,Mamadou,mamadou.ndiaye427@gmail.com,+221751714223,Touba,Client fidèle
+C00428,Fall,Seydina,seydina.fall428@gmail.com,+221753963207,Thiès,Achat terminé
+C00429,Sarr,Fatou,fatou.sarr429@gmail.com,+221755125320,Kaolack,Relance commerciale
+C00430,Gueye,Ibrahima,ibrahima.gueye430@gmail.com,+221721556968,Kaolack,Achat terminé
+C00431,Faye,Seydina,seydina.faye431@gmail.com,+221742188687,Kaolack,Premier contact
+C00432,Sarr,Seynabou,seynabou.sarr432@gmail.com,+221771053922,Dakar,Client fidèle
+C00433,Sarr,Fatou,fatou.sarr433@gmail.com,+221731110210,Ziguinchor,Premier contact
+C00434,Diallo,Cheikh,cheikh.diallo434@gmail.com,+221749849890,Touba,Client fidèle
+C00435,Sarr,Moussa,moussa.sarr435@gmail.com,+221747959004,Kaolack,Relance commerciale
+C00436,Fall,Mamadou,mamadou.fall436@gmail.com,+221735901022,Mbour,Ajout au panier
+C00437,Faye,Khadija,khadija.faye437@gmail.com,+221701221179,Kaolack,Client fidèle
+C00438,Diop,Fatou,fatou.diop438@gmail.com,+221773979553,Ziguinchor,Prospect
+C00439,Gueye,Seydina,seydina.gueye439@gmail.com,+221772349831,Touba,Réclamation
+C00440,Sy,Cheikh,cheikh.sy440@gmail.com,+221711464256,Mbour,Client fidèle
+C00441,Sy,Mariama,mariama.sy441@gmail.com,+221733351997,Saint-Louis,Relance commerciale
+C00442,Fall,Awa,awa.fall442@gmail.com,+221721223533,Kaolack,Ajout au panier
+C00443,Mbaye,Khadija,khadija.mbaye443@gmail.com,+221766970923,Saint-Louis,Premier contact
+C00444,Gueye,Moussa,moussa.gueye444@gmail.com,+221755625204,Kaolack,Relance commerciale
+C00445,Ba,Seynabou,seynabou.ba445@gmail.com,+221748007056,Saint-Louis,Ajout au panier
+C00446,Fall,Mamadou,mamadou.fall446@gmail.com,+221755726324,Thiès,Prospect
+C00447,Sarr,Mamadou,mamadou.sarr447@gmail.com,+221764615789,Saint-Louis,Réclamation
+C00448,Sarr,Mamadou,mamadou.sarr448@gmail.com,+221743745830,Touba,Relance commerciale
+C00449,Ba,Mamadou,mamadou.ba449@gmail.com,+221743842410,Dakar,Réclamation
+C00450,Gueye,Fatou,fatou.gueye450@gmail.com,+221778956541,Saint-Louis,Ajout au panier
+C00451,Pouye,Awa,awa.pouye451@gmail.com,+221766070454,Ziguinchor,Prospect
+C00452,Fall,Awa,awa.fall452@gmail.com,+221758877444,Saint-Louis,Ajout au panier
+C00453,Ba,Cheikh,cheikh.ba453@gmail.com,+221728355307,Saint-Louis,Prospect
+C00454,Diop,Astou,astou.diop454@gmail.com,+221715630542,Thiès,Réclamation
+C00455,Mbaye,Fatou,fatou.mbaye455@gmail.com,+221745513172,Dakar,Réclamation
+C00456,Diop,Khadija,khadija.diop456@gmail.com,+221788431427,Dakar,Prospect
+C00457,Faye,Cheikh,cheikh.faye457@gmail.com,+221711369570,Kaolack,Ajout au panier
+C00458,Pouye,Moussa,moussa.pouye458@gmail.com,+221711871290,Saint-Louis,Relance commerciale
+C00459,Diallo,Mamadou,mamadou.diallo459@gmail.com,+221763589991,Kaolack,Prospect
+C00460,Faye,Cheikh,cheikh.faye460@gmail.com,+221726022078,Mbour,Relance commerciale
+C00461,Fall,Seynabou,seynabou.fall461@gmail.com,+221731138649,Ziguinchor,Client fidèle
+C00462,Sow,Astou,astou.sow462@gmail.com,+221735847308,Ziguinchor,Premier contact
+C00463,Ba,Seydina,seydina.ba463@gmail.com,+221721777968,Ziguinchor,Réclamation
+C00464,Sarr,Fatou,fatou.sarr464@gmail.com,+221707331095,Thiès,Achat terminé
+C00465,Ba,Cheikh,cheikh.ba465@gmail.com,+221706595602,Mbour,Achat terminé
+C00466,Faye,Moussa,moussa.faye466@gmail.com,+221783637757,Touba,Achat terminé
+C00467,Faye,Moussa,moussa.faye467@gmail.com,+221735865190,Kaolack,Commande validée
+C00468,Ndiaye,Cheikh,cheikh.ndiaye468@gmail.com,+221785016818,Saint-Louis,Client fidèle
+C00469,Mbaye,Khadija,khadija.mbaye469@gmail.com,+221716706957,Ziguinchor,Commande validée
+C00470,Mbaye,Awa,awa.mbaye470@gmail.com,+221767413094,Thiès,Ajout au panier
+C00471,Diop,Astou,astou.diop471@gmail.com,+221765462647,Thiès,Achat terminé
+C00472,Fall,Astou,astou.fall472@gmail.com,+221709303883,Ziguinchor,Réclamation
+C00473,Diop,Mariama,mariama.diop473@gmail.com,+221749267346,Touba,Relance commerciale
+C00474,Ndiaye,Khadija,khadija.ndiaye474@gmail.com,+221773869605,Mbour,Achat terminé
+C00475,Diallo,Mamadou,mamadou.diallo475@gmail.com,+221703732425,Touba,Ajout au panier
+C00476,Ndiaye,Awa,awa.ndiaye476@gmail.com,+221731778245,Ziguinchor,Commande validée
+C00477,Diallo,Astou,astou.diallo477@gmail.com,+221786389248,Ziguinchor,Réclamation
+C00478,Ndiaye,Khadija,khadija.ndiaye478@gmail.com,+221761820923,Dakar,Prospect
+C00479,Diallo,Mariama,mariama.diallo479@gmail.com,+221744775368,Saint-Louis,Client fidèle
+C00480,Fall,Awa,awa.fall480@gmail.com,+221771572407,Thiès,Relance commerciale
+C00481,Sy,Astou,astou.sy481@gmail.com,+221712481252,Touba,Réclamation
+C00482,Pouye,Cheikh,cheikh.pouye482@gmail.com,+221724703641,Kaolack,Client fidèle
+C00483,Ndiaye,Ibrahima,ibrahima.ndiaye483@gmail.com,+221743112836,Thiès,Relance commerciale
+C00484,Diop,Ibrahima,ibrahima.diop484@gmail.com,+221764088792,Dakar,Premier contact
+C00485,Fall,Seydina,seydina.fall485@gmail.com,+221732043004,Touba,Premier contact
+C00486,Ndiaye,Fatou,fatou.ndiaye486@gmail.com,+221701172508,Saint-Louis,Réclamation
+C00487,Diallo,Moussa,moussa.diallo487@gmail.com,+221785823833,Touba,Commande validée
+C00488,Pouye,Moussa,moussa.pouye488@gmail.com,+221717620940,Dakar,Prospect
+C00489,Faye,Mamadou,mamadou.faye489@gmail.com,+221785491158,Mbour,Client fidèle
+C00490,Sy,Awa,awa.sy490@gmail.com,+221751160201,Mbour,Premier contact
+C00491,Pouye,Khadija,khadija.pouye491@gmail.com,+221746885783,Thiès,Prospect
+C00492,Pouye,Seydina,seydina.pouye492@gmail.com,+221783632877,Dakar,Premier contact
+C00493,Sarr,Khadija,khadija.sarr493@gmail.com,+221717929317,Dakar,Ajout au panier
+C00494,Diop,Awa,awa.diop494@gmail.com,+221724238803,Thiès,Prospect
+C00495,Gueye,Astou,astou.gueye495@gmail.com,+221752964911,Kaolack,Commande validée
+C00496,Sy,Astou,astou.sy496@gmail.com,+221704804996,Kaolack,Client fidèle
+C00497,Gueye,Mamadou,mamadou.gueye497@gmail.com,+221778291949,Touba,Réclamation
+C00498,Gueye,Seynabou,seynabou.gueye498@gmail.com,+221777665053,Saint-Louis,Relance commerciale
+C00499,Ndiaye,Mamadou,mamadou.ndiaye499@gmail.com,+221713872950,Touba,Client fidèle
+C00500,Sow,Ibrahima,ibrahima.sow500@gmail.com,+221729044232,Saint-Louis,Ajout au panier
+C00501,Mbaye,Awa,awa.mbaye501@gmail.com,+221778627021,Touba,Réclamation
+C00502,Mbaye,Khadija,khadija.mbaye502@gmail.com,+221722232605,Saint-Louis,Achat terminé
+C00503,Faye,Mamadou,mamadou.faye503@gmail.com,+221759513977,Kaolack,Relance commerciale
+C00504,Sarr,Moussa,moussa.sarr504@gmail.com,+221733914321,Mbour,Client fidèle
+C00505,Ba,Mamadou,mamadou.ba505@gmail.com,+221741209873,Saint-Louis,Réclamation
+C00506,Sarr,Awa,awa.sarr506@gmail.com,+221782445513,Thiès,Ajout au panier
+C00507,Sy,Awa,awa.sy507@gmail.com,+221755547544,Mbour,Commande validée
+C00508,Fall,Astou,astou.fall508@gmail.com,+221715256786,Mbour,Commande validée
+C00509,Mbaye,Fatou,fatou.mbaye509@gmail.com,+221759093803,Ziguinchor,Premier contact
+C00510,Sow,Cheikh,cheikh.sow510@gmail.com,+221765242551,Thiès,Premier contact
+C00511,Pouye,Awa,awa.pouye511@gmail.com,+221761214070,Thiès,Prospect
+C00512,Diop,Mamadou,mamadou.diop512@gmail.com,+221702605649,Mbour,Prospect
+C00513,Pouye,Fatou,fatou.pouye513@gmail.com,+221768639549,Touba,Réclamation
+C00514,Diop,Mariama,mariama.diop514@gmail.com,+221746283094,Mbour,Ajout au panier
+C00515,Ba,Mamadou,mamadou.ba515@gmail.com,+221784524960,Dakar,Relance commerciale
+C00516,Sy,Cheikh,cheikh.sy516@gmail.com,+221724783255,Kaolack,Ajout au panier
+C00517,Sy,Cheikh,cheikh.sy517@gmail.com,+221776475909,Kaolack,Client fidèle
+C00518,Fall,Seynabou,seynabou.fall518@gmail.com,+221765324959,Mbour,Client fidèle
+C00519,Faye,Ibrahima,ibrahima.faye519@gmail.com,+221715189853,Saint-Louis,Réclamation
+C00520,Fall,Cheikh,cheikh.fall520@gmail.com,+221716292558,Kaolack,Client fidèle
+C00521,Ba,Mariama,mariama.ba521@gmail.com,+221754581878,Touba,Achat terminé
+C00522,Faye,Ibrahima,ibrahima.faye522@gmail.com,+221705829358,Thiès,Premier contact
+C00523,Ndiaye,Cheikh,cheikh.ndiaye523@gmail.com,+221785860725,Thiès,Prospect
+C00524,Gueye,Ibrahima,ibrahima.gueye524@gmail.com,+221705053020,Dakar,Commande validée
+C00525,Sy,Cheikh,cheikh.sy525@gmail.com,+221731835813,Ziguinchor,Réclamation
+C00526,Ba,Moussa,moussa.ba526@gmail.com,+221707320760,Dakar,Achat terminé
+C00527,Sarr,Seynabou,seynabou.sarr527@gmail.com,+221729287918,Mbour,Commande validée
+C00528,Sy,Astou,astou.sy528@gmail.com,+221761479448,Thiès,Relance commerciale
+C00529,Sarr,Ibrahima,ibrahima.sarr529@gmail.com,+221703843500,Kaolack,Réclamation
+C00530,Diallo,Seydina,seydina.diallo530@gmail.com,+221782573204,Thiès,Réclamation
+C00531,Mbaye,Seydina,seydina.mbaye531@gmail.com,+221747518994,Saint-Louis,Ajout au panier
+C00532,Ndiaye,Mamadou,mamadou.ndiaye532@gmail.com,+221716670674,Saint-Louis,Commande validée
+C00533,Faye,Astou,astou.faye533@gmail.com,+221751294044,Dakar,Premier contact
+C00534,Pouye,Cheikh,cheikh.pouye534@gmail.com,+221788984263,Ziguinchor,Réclamation
+C00535,Fall,Seynabou,seynabou.fall535@gmail.com,+221735090080,Touba,Commande validée
+C00536,Diop,Seydina,seydina.diop536@gmail.com,+221728590723,Ziguinchor,Ajout au panier
+C00537,Sow,Khadija,khadija.sow537@gmail.com,+221712823705,Ziguinchor,Premier contact
+C00538,Fall,Khadija,khadija.fall538@gmail.com,+221746386014,Touba,Achat terminé
+C00539,Gueye,Fatou,fatou.gueye539@gmail.com,+221715661141,Touba,Premier contact
+C00540,Sow,Mamadou,mamadou.sow540@gmail.com,+221706323387,Kaolack,Prospect
+C00541,Diallo,Mamadou,mamadou.diallo541@gmail.com,+221753959911,Dakar,Premier contact
+C00542,Gueye,Awa,awa.gueye542@gmail.com,+221729601055,Ziguinchor,Ajout au panier
+C00543,Sy,Fatou,fatou.sy543@gmail.com,+221754665430,Thiès,Commande validée
+C00544,Ba,Fatou,fatou.ba544@gmail.com,+221737376164,Mbour,Réclamation
+C00545,Gueye,Ibrahima,ibrahima.gueye545@gmail.com,+221723849188,Dakar,Réclamation
+C00546,Sow,Khadija,khadija.sow546@gmail.com,+221777705768,Mbour,Réclamation
+C00547,Sarr,Mariama,mariama.sarr547@gmail.com,+221726055758,Touba,Relance commerciale
+C00548,Sy,Moussa,moussa.sy548@gmail.com,+221765841478,Touba,Client fidèle
+C00549,Ndiaye,Awa,awa.ndiaye549@gmail.com,+221738762586,Dakar,Prospect
+C00550,Ba,Moussa,moussa.ba550@gmail.com,+221765768091,Touba,Client fidèle
+C00551,Diallo,Khadija,khadija.diallo551@gmail.com,+221728397140,Saint-Louis,Réclamation
+C00552,Ba,Ibrahima,ibrahima.ba552@gmail.com,+221714972259,Mbour,Achat terminé
+C00553,Pouye,Khadija,khadija.pouye553@gmail.com,+221759172060,Dakar,Premier contact
+C00554,Pouye,Seynabou,seynabou.pouye554@gmail.com,+221778085084,Mbour,Achat terminé
+C00555,Ba,Moussa,moussa.ba555@gmail.com,+221765722935,Dakar,Ajout au panier
+C00556,Gueye,Khadija,khadija.gueye556@gmail.com,+221746551034,Dakar,Relance commerciale
+C00557,Sy,Astou,astou.sy557@gmail.com,+221789746370,Touba,Achat terminé
+C00558,Gueye,Moussa,moussa.gueye558@gmail.com,+221742578241,Dakar,Réclamation
+C00559,Diallo,Astou,astou.diallo559@gmail.com,+221764822457,Thiès,Achat terminé
+C00560,Sy,Seynabou,seynabou.sy560@gmail.com,+221742006412,Mbour,Client fidèle
+C00561,Ndiaye,Khadija,khadija.ndiaye561@gmail.com,+221717590234,Saint-Louis,Réclamation
+C00562,Sow,Astou,astou.sow562@gmail.com,+221704635698,Dakar,Commande validée
+C00563,Mbaye,Seydina,seydina.mbaye563@gmail.com,+221703499400,Thiès,Client fidèle
+C00564,Mbaye,Cheikh,cheikh.mbaye564@gmail.com,+221718054263,Kaolack,Commande validée
+C00565,Diallo,Fatou,fatou.diallo565@gmail.com,+221751007017,Mbour,Réclamation
+C00566,Ba,Mamadou,mamadou.ba566@gmail.com,+221733280969,Thiès,Premier contact
+C00567,Pouye,Moussa,moussa.pouye567@gmail.com,+221737295305,Saint-Louis,Commande validée
+C00568,Sy,Awa,awa.sy568@gmail.com,+221724653093,Kaolack,Client fidèle
+C00569,Diallo,Mamadou,mamadou.diallo569@gmail.com,+221785962924,Mbour,Réclamation
+C00570,Diallo,Awa,awa.diallo570@gmail.com,+221756491968,Touba,Premier contact
+C00571,Ndiaye,Awa,awa.ndiaye571@gmail.com,+221764032752,Dakar,Commande validée
+C00572,Diop,Seydina,seydina.diop572@gmail.com,+221751864861,Saint-Louis,Client fidèle
+C00573,Gueye,Ibrahima,ibrahima.gueye573@gmail.com,+221701837822,Saint-Louis,Ajout au panier
+C00574,Sarr,Seydina,seydina.sarr574@gmail.com,+221738888549,Kaolack,Client fidèle
+C00575,Mbaye,Mamadou,mamadou.mbaye575@gmail.com,+221771471014,Mbour,Prospect
+C00576,Ndiaye,Awa,awa.ndiaye576@gmail.com,+221711983491,Thiès,Client fidèle
+C00577,Sarr,Khadija,khadija.sarr577@gmail.com,+221782455853,Kaolack,Ajout au panier
+C00578,Sy,Mamadou,mamadou.sy578@gmail.com,+221784953724,Dakar,Client fidèle
+C00579,Diallo,Astou,astou.diallo579@gmail.com,+221724102602,Kaolack,Prospect
+C00580,Sarr,Seydina,seydina.sarr580@gmail.com,+221772723407,Saint-Louis,Prospect
+C00581,Ba,Ibrahima,ibrahima.ba581@gmail.com,+221733883324,Saint-Louis,Commande validée
+C00582,Pouye,Seydina,seydina.pouye582@gmail.com,+221743931145,Mbour,Réclamation
+C00583,Mbaye,Mariama,mariama.mbaye583@gmail.com,+221729187081,Touba,Client fidèle
+C00584,Diallo,Awa,awa.diallo584@gmail.com,+221717941189,Mbour,Achat terminé
+C00585,Diallo,Khadija,khadija.diallo585@gmail.com,+221736696264,Saint-Louis,Ajout au panier
+C00586,Fall,Astou,astou.fall586@gmail.com,+221754933954,Touba,Commande validée
+C00587,Sow,Astou,astou.sow587@gmail.com,+221716607195,Saint-Louis,Réclamation
+C00588,Diallo,Moussa,moussa.diallo588@gmail.com,+221766636318,Ziguinchor,Relance commerciale
+C00589,Ndiaye,Seynabou,seynabou.ndiaye589@gmail.com,+221783213070,Dakar,Ajout au panier
+C00590,Mbaye,Seynabou,seynabou.mbaye590@gmail.com,+221744279763,Mbour,Relance commerciale
+C00591,Ndiaye,Awa,awa.ndiaye591@gmail.com,+221728023285,Touba,Ajout au panier
+C00592,Gueye,Mamadou,mamadou.gueye592@gmail.com,+221715141424,Thiès,Commande validée
+C00593,Ndiaye,Awa,awa.ndiaye593@gmail.com,+221734199808,Mbour,Prospect
+C00594,Pouye,Astou,astou.pouye594@gmail.com,+221723018176,Touba,Client fidèle
+C00595,Diallo,Awa,awa.diallo595@gmail.com,+221706622958,Thiès,Client fidèle
+C00596,Pouye,Khadija,khadija.pouye596@gmail.com,+221701229890,Saint-Louis,Ajout au panier
+C00597,Sy,Fatou,fatou.sy597@gmail.com,+221753890310,Touba,Relance commerciale
+C00598,Ba,Ibrahima,ibrahima.ba598@gmail.com,+221728994601,Mbour,Réclamation
+C00599,Sy,Khadija,khadija.sy599@gmail.com,+221778285267,Kaolack,Achat terminé
+C00600,Faye,Mariama,mariama.faye600@gmail.com,+221705118143,Touba,Ajout au panier
+C00601,Sarr,Khadija,khadija.sarr601@gmail.com,+221784742870,Thiès,Prospect
+C00602,Diop,Seynabou,seynabou.diop602@gmail.com,+221701665756,Ziguinchor,Relance commerciale
+C00603,Sarr,Seydina,seydina.sarr603@gmail.com,+221772490415,Touba,Client fidèle
+C00604,Sy,Mamadou,mamadou.sy604@gmail.com,+221704179952,Ziguinchor,Achat terminé
+C00605,Sy,Khadija,khadija.sy605@gmail.com,+221751170454,Thiès,Commande validée
+C00606,Diallo,Mamadou,mamadou.diallo606@gmail.com,+221748163357,Kaolack,Réclamation
+C00607,Diallo,Seynabou,seynabou.diallo607@gmail.com,+221754329924,Mbour,Prospect
+C00608,Mbaye,Mamadou,mamadou.mbaye608@gmail.com,+221783426880,Mbour,Réclamation
+C00609,Fall,Moussa,moussa.fall609@gmail.com,+221706872131,Touba,Premier contact
+C00610,Diallo,Cheikh,cheikh.diallo610@gmail.com,+221708912080,Dakar,Ajout au panier
+C00611,Sow,Mamadou,mamadou.sow611@gmail.com,+221718430327,Ziguinchor,Client fidèle
+C00612,Ba,Awa,awa.ba612@gmail.com,+221728069178,Dakar,Réclamation
+C00613,Pouye,Astou,astou.pouye613@gmail.com,+221741281937,Saint-Louis,Relance commerciale
+C00614,Sarr,Cheikh,cheikh.sarr614@gmail.com,+221764172687,Kaolack,Ajout au panier
+C00615,Mbaye,Mariama,mariama.mbaye615@gmail.com,+221764145770,Saint-Louis,Prospect
+C00616,Sow,Mariama,mariama.sow616@gmail.com,+221778949007,Ziguinchor,Prospect
+C00617,Sarr,Mariama,mariama.sarr617@gmail.com,+221789455712,Touba,Relance commerciale
+C00618,Ba,Mariama,mariama.ba618@gmail.com,+221721548925,Kaolack,Relance commerciale
+C00619,Ndiaye,Seynabou,seynabou.ndiaye619@gmail.com,+221735607869,Dakar,Réclamation
+C00620,Ndiaye,Ibrahima,ibrahima.ndiaye620@gmail.com,+221707805021,Thiès,Relance commerciale
+C00621,Diop,Cheikh,cheikh.diop621@gmail.com,+221762714187,Kaolack,Prospect
+C00622,Ba,Fatou,fatou.ba622@gmail.com,+221783107950,Saint-Louis,Client fidèle
+C00623,Faye,Awa,awa.faye623@gmail.com,+221708677180,Mbour,Premier contact
+C00624,Diallo,Khadija,khadija.diallo624@gmail.com,+221713326642,Kaolack,Client fidèle
+C00625,Diop,Seydina,seydina.diop625@gmail.com,+221719011605,Thiès,Premier contact
+C00626,Faye,Mariama,mariama.faye626@gmail.com,+221736397459,Thiès,Commande validée
+C00627,Sy,Fatou,fatou.sy627@gmail.com,+221755268410,Saint-Louis,Relance commerciale
+C00628,Sarr,Khadija,khadija.sarr628@gmail.com,+221715115081,Thiès,Client fidèle
+C00629,Mbaye,Khadija,khadija.mbaye629@gmail.com,+221771126933,Mbour,Achat terminé
+C00630,Gueye,Mamadou,mamadou.gueye630@gmail.com,+221788740618,Kaolack,Réclamation
+C00631,Mbaye,Mariama,mariama.mbaye631@gmail.com,+221763183190,Mbour,Achat terminé
+C00632,Gueye,Seynabou,seynabou.gueye632@gmail.com,+221731262006,Saint-Louis,Client fidèle
+C00633,Sy,Fatou,fatou.sy633@gmail.com,+221744295436,Touba,Réclamation
+C00634,Fall,Seynabou,seynabou.fall634@gmail.com,+221763340572,Kaolack,Réclamation
+C00635,Sy,Mamadou,mamadou.sy635@gmail.com,+221734276543,Touba,Ajout au panier
+C00636,Pouye,Mamadou,mamadou.pouye636@gmail.com,+221723362752,Touba,Achat terminé
+C00637,Sow,Cheikh,cheikh.sow637@gmail.com,+221763235419,Dakar,Commande validée
+C00638,Sow,Mariama,mariama.sow638@gmail.com,+221726172606,Kaolack,Achat terminé
+C00639,Gueye,Moussa,moussa.gueye639@gmail.com,+221701303808,Kaolack,Réclamation
+C00640,Faye,Moussa,moussa.faye640@gmail.com,+221737924320,Touba,Prospect
+C00641,Gueye,Cheikh,cheikh.gueye641@gmail.com,+221706934195,Touba,Réclamation
+C00642,Diop,Seydina,seydina.diop642@gmail.com,+221748256296,Saint-Louis,Prospect
+C00643,Fall,Cheikh,cheikh.fall643@gmail.com,+221732110109,Saint-Louis,Commande validée
+C00644,Faye,Astou,astou.faye644@gmail.com,+221726673006,Saint-Louis,Relance commerciale
+C00645,Pouye,Astou,astou.pouye645@gmail.com,+221753370188,Ziguinchor,Relance commerciale
+C00646,Sarr,Seydina,seydina.sarr646@gmail.com,+221714815239,Touba,Client fidèle
+C00647,Fall,Moussa,moussa.fall647@gmail.com,+221702487774,Thiès,Prospect
+C00648,Faye,Fatou,fatou.faye648@gmail.com,+221754528621,Kaolack,Relance commerciale
+C00649,Diallo,Fatou,fatou.diallo649@gmail.com,+221778110448,Dakar,Achat terminé
+C00650,Diop,Fatou,fatou.diop650@gmail.com,+221742866563,Dakar,Prospect
+C00651,Faye,Seydina,seydina.faye651@gmail.com,+221705590382,Touba,Premier contact
+C00652,Sy,Khadija,khadija.sy652@gmail.com,+221728670316,Mbour,Relance commerciale
+C00653,Sow,Ibrahima,ibrahima.sow653@gmail.com,+221778559484,Touba,Client fidèle
+C00654,Ndiaye,Mariama,mariama.ndiaye654@gmail.com,+221754763432,Dakar,Achat terminé
+C00655,Diallo,Cheikh,cheikh.diallo655@gmail.com,+221738929821,Touba,Achat terminé
+C00656,Ba,Seydina,seydina.ba656@gmail.com,+221733052417,Saint-Louis,Ajout au panier
+C00657,Ba,Cheikh,cheikh.ba657@gmail.com,+221745396527,Ziguinchor,Réclamation
+C00658,Diallo,Ibrahima,ibrahima.diallo658@gmail.com,+221763011992,Thiès,Prospect
+C00659,Sow,Mariama,mariama.sow659@gmail.com,+221708971824,Ziguinchor,Relance commerciale
+C00660,Fall,Ibrahima,ibrahima.fall660@gmail.com,+221731635500,Touba,Premier contact
+C00661,Sarr,Khadija,khadija.sarr661@gmail.com,+221783337757,Kaolack,Premier contact
+C00662,Sy,Moussa,moussa.sy662@gmail.com,+221711531033,Dakar,Prospect
+C00663,Mbaye,Cheikh,cheikh.mbaye663@gmail.com,+221744920240,Mbour,Ajout au panier
+C00664,Mbaye,Moussa,moussa.mbaye664@gmail.com,+221784388515,Ziguinchor,Relance commerciale
+C00665,Pouye,Moussa,moussa.pouye665@gmail.com,+221762173920,Saint-Louis,Achat terminé
+C00666,Diallo,Mariama,mariama.diallo666@gmail.com,+221754268310,Touba,Premier contact
+C00667,Sarr,Seydina,seydina.sarr667@gmail.com,+221713163845,Saint-Louis,Commande validée
+C00668,Diop,Ibrahima,ibrahima.diop668@gmail.com,+221771331219,Dakar,Client fidèle
+C00669,Fall,Astou,astou.fall669@gmail.com,+221746967752,Thiès,Réclamation
+C00670,Mbaye,Awa,awa.mbaye670@gmail.com,+221784849320,Kaolack,Commande validée
+C00671,Sarr,Fatou,fatou.sarr671@gmail.com,+221761196257,Touba,Client fidèle
+C00672,Diallo,Cheikh,cheikh.diallo672@gmail.com,+221768676750,Mbour,Premier contact
+C00673,Gueye,Ibrahima,ibrahima.gueye673@gmail.com,+221789978629,Kaolack,Prospect
+C00674,Mbaye,Fatou,fatou.mbaye674@gmail.com,+221751683593,Saint-Louis,Ajout au panier
+C00675,Ba,Moussa,moussa.ba675@gmail.com,+221726792081,Mbour,Commande validée
+C00676,Ba,Seynabou,seynabou.ba676@gmail.com,+221782296311,Ziguinchor,Relance commerciale
+C00677,Sow,Mamadou,mamadou.sow677@gmail.com,+221723867718,Touba,Commande validée
+C00678,Fall,Mamadou,mamadou.fall678@gmail.com,+221735153651,Dakar,Premier contact
+C00679,Ndiaye,Khadija,khadija.ndiaye679@gmail.com,+221746029305,Touba,Premier contact
+C00680,Gueye,Awa,awa.gueye680@gmail.com,+221731968047,Kaolack,Prospect
+C00681,Diallo,Seydina,seydina.diallo681@gmail.com,+221705035437,Kaolack,Ajout au panier
+C00682,Ndiaye,Mariama,mariama.ndiaye682@gmail.com,+221755416177,Ziguinchor,Achat terminé
+C00683,Sarr,Moussa,moussa.sarr683@gmail.com,+221762779075,Kaolack,Relance commerciale
+C00684,Pouye,Cheikh,cheikh.pouye684@gmail.com,+221771394153,Touba,Client fidèle
+C00685,Sarr,Moussa,moussa.sarr685@gmail.com,+221771101057,Thiès,Achat terminé
+C00686,Diallo,Khadija,khadija.diallo686@gmail.com,+221733118375,Mbour,Réclamation
+C00687,Sy,Cheikh,cheikh.sy687@gmail.com,+221781295274,Touba,Ajout au panier
+C00688,Faye,Moussa,moussa.faye688@gmail.com,+221773232990,Ziguinchor,Premier contact
+C00689,Faye,Seynabou,seynabou.faye689@gmail.com,+221768373422,Kaolack,Premier contact
+C00690,Gueye,Astou,astou.gueye690@gmail.com,+221775591100,Thiès,Réclamation
+C00691,Diallo,Mamadou,mamadou.diallo691@gmail.com,+221774151678,Ziguinchor,Réclamation
+C00692,Sow,Seynabou,seynabou.sow692@gmail.com,+221707439889,Ziguinchor,Prospect
+C00693,Sarr,Moussa,moussa.sarr693@gmail.com,+221753646064,Ziguinchor,Commande validée
+C00694,Gueye,Mamadou,mamadou.gueye694@gmail.com,+221714965476,Saint-Louis,Achat terminé
+C00695,Faye,Mariama,mariama.faye695@gmail.com,+221762744909,Dakar,Commande validée
+C00696,Ba,Moussa,moussa.ba696@gmail.com,+221753375424,Touba,Premier contact
+C00697,Sow,Mamadou,mamadou.sow697@gmail.com,+221778596498,Dakar,Commande validée
+C00698,Diop,Seydina,seydina.diop698@gmail.com,+221785793395,Ziguinchor,Achat terminé
+C00699,Ba,Astou,astou.ba699@gmail.com,+221738897097,Kaolack,Client fidèle
+C00700,Sy,Cheikh,cheikh.sy700@gmail.com,+221734035849,Kaolack,Prospect
+C00701,Mbaye,Awa,awa.mbaye701@gmail.com,+221734383773,Dakar,Réclamation
+C00702,Diallo,Khadija,khadija.diallo702@gmail.com,+221777391371,Ziguinchor,Premier contact
+C00703,Ndiaye,Seydina,seydina.ndiaye703@gmail.com,+221727672743,Dakar,Achat terminé
+C00704,Fall,Astou,astou.fall704@gmail.com,+221713381891,Touba,Commande validée
+C00705,Diop,Moussa,moussa.diop705@gmail.com,+221724683080,Touba,Relance commerciale
+C00706,Gueye,Moussa,moussa.gueye706@gmail.com,+221785235452,Touba,Achat terminé
+C00707,Faye,Cheikh,cheikh.faye707@gmail.com,+221761691025,Dakar,Ajout au panier
+C00708,Ba,Mamadou,mamadou.ba708@gmail.com,+221708612614,Ziguinchor,Achat terminé
+C00709,Faye,Awa,awa.faye709@gmail.com,+221748250972,Dakar,Relance commerciale
+C00710,Faye,Astou,astou.faye710@gmail.com,+221766644943,Ziguinchor,Premier contact
+C00711,Sy,Astou,astou.sy711@gmail.com,+221767532145,Touba,Prospect
+C00712,Fall,Seydina,seydina.fall712@gmail.com,+221734820435,Kaolack,Réclamation
+C00713,Gueye,Cheikh,cheikh.gueye713@gmail.com,+221723779229,Ziguinchor,Achat terminé
+C00714,Ba,Ibrahima,ibrahima.ba714@gmail.com,+221702944727,Dakar,Achat terminé
+C00715,Pouye,Astou,astou.pouye715@gmail.com,+221726571206,Thiès,Commande validée
+C00716,Ndiaye,Cheikh,cheikh.ndiaye716@gmail.com,+221777479545,Touba,Achat terminé
+C00717,Sy,Seynabou,seynabou.sy717@gmail.com,+221733708320,Ziguinchor,Premier contact
+C00718,Mbaye,Moussa,moussa.mbaye718@gmail.com,+221722615134,Thiès,Relance commerciale
+C00719,Sarr,Cheikh,cheikh.sarr719@gmail.com,+221718817561,Saint-Louis,Prospect
+C00720,Mbaye,Astou,astou.mbaye720@gmail.com,+221743759465,Dakar,Commande validée
+C00721,Ndiaye,Fatou,fatou.ndiaye721@gmail.com,+221701840659,Ziguinchor,Premier contact
+C00722,Diallo,Khadija,khadija.diallo722@gmail.com,+221716195971,Dakar,Client fidèle
+C00723,Sow,Seynabou,seynabou.sow723@gmail.com,+221706978270,Mbour,Ajout au panier
+C00724,Faye,Cheikh,cheikh.faye724@gmail.com,+221729509216,Touba,Prospect
+C00725,Sarr,Seydina,seydina.sarr725@gmail.com,+221745305650,Touba,Relance commerciale
+C00726,Sarr,Ibrahima,ibrahima.sarr726@gmail.com,+221707626772,Saint-Louis,Réclamation
+C00727,Ndiaye,Cheikh,cheikh.ndiaye727@gmail.com,+221768102108,Mbour,Réclamation
+C00728,Mbaye,Ibrahima,ibrahima.mbaye728@gmail.com,+221707877994,Mbour,Client fidèle
+C00729,Mbaye,Astou,astou.mbaye729@gmail.com,+221726613367,Touba,Client fidèle
+C00730,Sarr,Awa,awa.sarr730@gmail.com,+221726316225,Saint-Louis,Premier contact
+C00731,Mbaye,Seydina,seydina.mbaye731@gmail.com,+221703571827,Touba,Premier contact
+C00732,Diallo,Seydina,seydina.diallo732@gmail.com,+221771611270,Dakar,Relance commerciale
+C00733,Diallo,Mamadou,mamadou.diallo733@gmail.com,+221788299468,Saint-Louis,Commande validée
+C00734,Sow,Mamadou,mamadou.sow734@gmail.com,+221734795921,Saint-Louis,Ajout au panier
+C00735,Faye,Seydina,seydina.faye735@gmail.com,+221727883518,Kaolack,Prospect
+C00736,Sarr,Fatou,fatou.sarr736@gmail.com,+221789505179,Thiès,Prospect
+C00737,Faye,Seynabou,seynabou.faye737@gmail.com,+221738775556,Dakar,Commande validée
+C00738,Pouye,Mariama,mariama.pouye738@gmail.com,+221705067751,Thiès,Ajout au panier
+C00739,Ba,Mamadou,mamadou.ba739@gmail.com,+221709292933,Touba,Relance commerciale
+C00740,Gueye,Ibrahima,ibrahima.gueye740@gmail.com,+221747738112,Kaolack,Ajout au panier
+C00741,Sarr,Astou,astou.sarr741@gmail.com,+221779498885,Kaolack,Premier contact
+C00742,Sy,Khadija,khadija.sy742@gmail.com,+221732249040,Thiès,Achat terminé
+C00743,Sow,Mamadou,mamadou.sow743@gmail.com,+221781270165,Ziguinchor,Relance commerciale
+C00744,Fall,Mamadou,mamadou.fall744@gmail.com,+221726264644,Dakar,Premier contact
+C00745,Sow,Ibrahima,ibrahima.sow745@gmail.com,+221788870724,Touba,Premier contact
+C00746,Sy,Moussa,moussa.sy746@gmail.com,+221745722630,Touba,Prospect
+C00747,Diop,Cheikh,cheikh.diop747@gmail.com,+221756448424,Mbour,Prospect
+C00748,Diallo,Awa,awa.diallo748@gmail.com,+221703798268,Ziguinchor,Premier contact
+C00749,Sow,Awa,awa.sow749@gmail.com,+221736702279,Touba,Achat terminé
+C00750,Faye,Ibrahima,ibrahima.faye750@gmail.com,+221785974579,Ziguinchor,Premier contact
+C00751,Sy,Moussa,moussa.sy751@gmail.com,+221752891974,Thiès,Premier contact
+C00752,Ndiaye,Khadija,khadija.ndiaye752@gmail.com,+221745124675,Thiès,Achat terminé
+C00753,Ndiaye,Awa,awa.ndiaye753@gmail.com,+221745224726,Thiès,Achat terminé
+C00754,Sy,Moussa,moussa.sy754@gmail.com,+221752089013,Kaolack,Premier contact
+C00755,Mbaye,Seydina,seydina.mbaye755@gmail.com,+221755228980,Mbour,Relance commerciale
+C00756,Faye,Mariama,mariama.faye756@gmail.com,+221767124890,Thiès,Réclamation
+C00757,Diop,Awa,awa.diop757@gmail.com,+221741883339,Thiès,Premier contact
+C00758,Fall,Mariama,mariama.fall758@gmail.com,+221708924026,Thiès,Prospect
+C00759,Mbaye,Moussa,moussa.mbaye759@gmail.com,+221742058991,Kaolack,Ajout au panier
+C00760,Diallo,Moussa,moussa.diallo760@gmail.com,+221751203415,Dakar,Prospect
+C00761,Fall,Cheikh,cheikh.fall761@gmail.com,+221715693846,Saint-Louis,Ajout au panier
+C00762,Diallo,Seynabou,seynabou.diallo762@gmail.com,+221751724178,Dakar,Prospect
+C00763,Gueye,Mamadou,mamadou.gueye763@gmail.com,+221752988604,Touba,Achat terminé
+C00764,Diallo,Cheikh,cheikh.diallo764@gmail.com,+221777863960,Ziguinchor,Achat terminé
+C00765,Ba,Seydina,seydina.ba765@gmail.com,+221786072843,Touba,Client fidèle
+C00766,Pouye,Cheikh,cheikh.pouye766@gmail.com,+221712655322,Mbour,Réclamation
+C00767,Mbaye,Mariama,mariama.mbaye767@gmail.com,+221723550800,Ziguinchor,Client fidèle
+C00768,Sow,Seydina,seydina.sow768@gmail.com,+221757463522,Dakar,Client fidèle
+C00769,Ba,Moussa,moussa.ba769@gmail.com,+221754045538,Kaolack,Achat terminé
+C00770,Sarr,Seydina,seydina.sarr770@gmail.com,+221719419089,Touba,Ajout au panier
+C00771,Gueye,Astou,astou.gueye771@gmail.com,+221725796093,Saint-Louis,Réclamation
+C00772,Diop,Cheikh,cheikh.diop772@gmail.com,+221705128612,Mbour,Achat terminé
+C00773,Gueye,Fatou,fatou.gueye773@gmail.com,+221747385150,Mbour,Premier contact
+C00774,Diop,Mamadou,mamadou.diop774@gmail.com,+221782901391,Kaolack,Commande validée
+C00775,Ndiaye,Mariama,mariama.ndiaye775@gmail.com,+221786216925,Touba,Commande validée
+C00776,Faye,Mamadou,mamadou.faye776@gmail.com,+221774146208,Thiès,Achat terminé
+C00777,Pouye,Awa,awa.pouye777@gmail.com,+221746810248,Dakar,Achat terminé
+C00778,Diallo,Seynabou,seynabou.diallo778@gmail.com,+221702741111,Saint-Louis,Commande validée
+C00779,Gueye,Fatou,fatou.gueye779@gmail.com,+221777189768,Mbour,Achat terminé
+C00780,Gueye,Awa,awa.gueye780@gmail.com,+221763993431,Dakar,Premier contact
+C00781,Sow,Khadija,khadija.sow781@gmail.com,+221721658937,Mbour,Réclamation
+C00782,Diallo,Awa,awa.diallo782@gmail.com,+221777269984,Dakar,Réclamation
+C00783,Faye,Fatou,fatou.faye783@gmail.com,+221753208788,Thiès,Client fidèle
+C00784,Fall,Awa,awa.fall784@gmail.com,+221719804155,Mbour,Réclamation
+C00785,Sy,Ibrahima,ibrahima.sy785@gmail.com,+221718080698,Ziguinchor,Relance commerciale
+C00786,Gueye,Awa,awa.gueye786@gmail.com,+221729669418,Saint-Louis,Commande validée
+C00787,Mbaye,Moussa,moussa.mbaye787@gmail.com,+221737482704,Touba,Premier contact
+C00788,Mbaye,Seydina,seydina.mbaye788@gmail.com,+221715698814,Ziguinchor,Réclamation
+C00789,Ndiaye,Astou,astou.ndiaye789@gmail.com,+221747276430,Thiès,Commande validée
+C00790,Sy,Ibrahima,ibrahima.sy790@gmail.com,+221748211963,Dakar,Ajout au panier
+C00791,Sarr,Seydina,seydina.sarr791@gmail.com,+221739871278,Touba,Achat terminé
+C00792,Diop,Seynabou,seynabou.diop792@gmail.com,+221785498419,Kaolack,Achat terminé
+C00793,Ndiaye,Cheikh,cheikh.ndiaye793@gmail.com,+221704524535,Ziguinchor,Commande validée
+C00794,Sarr,Moussa,moussa.sarr794@gmail.com,+221764810993,Saint-Louis,Prospect
+C00795,Mbaye,Moussa,moussa.mbaye795@gmail.com,+221777018484,Thiès,Prospect
+C00796,Ndiaye,Fatou,fatou.ndiaye796@gmail.com,+221732225396,Saint-Louis,Réclamation
+C00797,Sarr,Seynabou,seynabou.sarr797@gmail.com,+221762295399,Kaolack,Achat terminé
+C00798,Diallo,Seynabou,seynabou.diallo798@gmail.com,+221724041426,Thiès,Premier contact
+C00799,Fall,Ibrahima,ibrahima.fall799@gmail.com,+221721498348,Kaolack,Ajout au panier
+C00800,Sy,Seynabou,seynabou.sy800@gmail.com,+221775977999,Kaolack,Réclamation
+C00801,Sy,Cheikh,cheikh.sy801@gmail.com,+221758875743,Saint-Louis,Client fidèle
+C00802,Sarr,Seynabou,seynabou.sarr802@gmail.com,+221778873239,Saint-Louis,Client fidèle
+C00803,Sow,Seydina,seydina.sow803@gmail.com,+221708942261,Dakar,Achat terminé
+C00804,Sy,Cheikh,cheikh.sy804@gmail.com,+221781961930,Dakar,Réclamation
+C00805,Gueye,Ibrahima,ibrahima.gueye805@gmail.com,+221787275406,Dakar,Relance commerciale
+C00806,Ndiaye,Awa,awa.ndiaye806@gmail.com,+221762323378,Thiès,Prospect
+C00807,Sow,Cheikh,cheikh.sow807@gmail.com,+221728107780,Saint-Louis,Client fidèle
+C00808,Ndiaye,Seynabou,seynabou.ndiaye808@gmail.com,+221733494271,Kaolack,Achat terminé
+C00809,Gueye,Fatou,fatou.gueye809@gmail.com,+221739952994,Saint-Louis,Relance commerciale
+C00810,Diallo,Seynabou,seynabou.diallo810@gmail.com,+221739804350,Kaolack,Commande validée
+C00811,Gueye,Mamadou,mamadou.gueye811@gmail.com,+221724332909,Ziguinchor,Relance commerciale
+C00812,Sy,Awa,awa.sy812@gmail.com,+221739138050,Saint-Louis,Ajout au panier
+C00813,Mbaye,Cheikh,cheikh.mbaye813@gmail.com,+221702068974,Dakar,Premier contact
+C00814,Sarr,Moussa,moussa.sarr814@gmail.com,+221716177773,Thiès,Achat terminé
+C00815,Diop,Seynabou,seynabou.diop815@gmail.com,+221735533343,Kaolack,Client fidèle
+C00816,Sarr,Awa,awa.sarr816@gmail.com,+221729639016,Thiès,Prospect
+C00817,Gueye,Cheikh,cheikh.gueye817@gmail.com,+221789678490,Mbour,Ajout au panier
+C00818,Sow,Awa,awa.sow818@gmail.com,+221761905044,Mbour,Client fidèle
+C00819,Gueye,Seynabou,seynabou.gueye819@gmail.com,+221746684701,Thiès,Réclamation
+C00820,Diallo,Mariama,mariama.diallo820@gmail.com,+221764748472,Thiès,Client fidèle
+C00821,Mbaye,Fatou,fatou.mbaye821@gmail.com,+221779181911,Ziguinchor,Relance commerciale
+C00822,Diop,Astou,astou.diop822@gmail.com,+221787152655,Ziguinchor,Prospect
+C00823,Pouye,Ibrahima,ibrahima.pouye823@gmail.com,+221787980454,Ziguinchor,Premier contact
+C00824,Ba,Ibrahima,ibrahima.ba824@gmail.com,+221755305666,Touba,Premier contact
+C00825,Pouye,Khadija,khadija.pouye825@gmail.com,+221721882478,Thiès,Client fidèle
+C00826,Faye,Fatou,fatou.faye826@gmail.com,+221754041393,Ziguinchor,Premier contact
+C00827,Pouye,Mamadou,mamadou.pouye827@gmail.com,+221763800657,Kaolack,Relance commerciale
+C00828,Sow,Fatou,fatou.sow828@gmail.com,+221723010819,Mbour,Relance commerciale
+C00829,Diop,Seydina,seydina.diop829@gmail.com,+221739671651,Kaolack,Achat terminé
+C00830,Pouye,Seynabou,seynabou.pouye830@gmail.com,+221749466071,Kaolack,Prospect
+C00831,Faye,Ibrahima,ibrahima.faye831@gmail.com,+221707404539,Saint-Louis,Réclamation
+C00832,Gueye,Mariama,mariama.gueye832@gmail.com,+221784220483,Kaolack,Relance commerciale
+C00833,Sow,Seydina,seydina.sow833@gmail.com,+221719458325,Ziguinchor,Premier contact
+C00834,Diop,Astou,astou.diop834@gmail.com,+221784455210,Dakar,Client fidèle
+C00835,Diop,Astou,astou.diop835@gmail.com,+221743710567,Dakar,Premier contact
+C00836,Ba,Khadija,khadija.ba836@gmail.com,+221762578384,Ziguinchor,Ajout au panier
+C00837,Mbaye,Mamadou,mamadou.mbaye837@gmail.com,+221744712769,Saint-Louis,Achat terminé
+C00838,Faye,Fatou,fatou.faye838@gmail.com,+221759472376,Touba,Prospect
+C00839,Mbaye,Cheikh,cheikh.mbaye839@gmail.com,+221738438672,Mbour,Ajout au panier
+C00840,Sow,Mariama,mariama.sow840@gmail.com,+221778858395,Touba,Relance commerciale
+C00841,Fall,Awa,awa.fall841@gmail.com,+221779186352,Dakar,Relance commerciale
+C00842,Sarr,Astou,astou.sarr842@gmail.com,+221764901347,Kaolack,Client fidèle
+C00843,Diop,Seydina,seydina.diop843@gmail.com,+221762409580,Ziguinchor,Prospect
+C00844,Fall,Ibrahima,ibrahima.fall844@gmail.com,+221784619446,Touba,Client fidèle
+C00845,Ba,Moussa,moussa.ba845@gmail.com,+221773965836,Saint-Louis,Réclamation
+C00846,Diallo,Mamadou,mamadou.diallo846@gmail.com,+221764536489,Saint-Louis,Commande validée
+C00847,Fall,Seynabou,seynabou.fall847@gmail.com,+221737353941,Touba,Achat terminé
+C00848,Gueye,Khadija,khadija.gueye848@gmail.com,+221703463244,Mbour,Commande validée
+C00849,Gueye,Cheikh,cheikh.gueye849@gmail.com,+221754568859,Saint-Louis,Réclamation
+C00850,Fall,Mamadou,mamadou.fall850@gmail.com,+221772376108,Ziguinchor,Achat terminé
+C00851,Ndiaye,Cheikh,cheikh.ndiaye851@gmail.com,+221708521048,Dakar,Premier contact
+C00852,Faye,Awa,awa.faye852@gmail.com,+221717973515,Saint-Louis,Premier contact
+C00853,Ndiaye,Cheikh,cheikh.ndiaye853@gmail.com,+221742347217,Saint-Louis,Achat terminé
+C00854,Sow,Khadija,khadija.sow854@gmail.com,+221749308137,Touba,Premier contact
+C00855,Diop,Seydina,seydina.diop855@gmail.com,+221767393888,Thiès,Commande validée
+C00856,Pouye,Mariama,mariama.pouye856@gmail.com,+221726941939,Kaolack,Réclamation
+C00857,Sy,Mamadou,mamadou.sy857@gmail.com,+221718661749,Mbour,Ajout au panier
+C00858,Gueye,Fatou,fatou.gueye858@gmail.com,+221785279247,Kaolack,Commande validée
+C00859,Faye,Seynabou,seynabou.faye859@gmail.com,+221747332910,Dakar,Commande validée
+C00860,Sow,Ibrahima,ibrahima.sow860@gmail.com,+221774715317,Mbour,Commande validée
+C00861,Diallo,Seydina,seydina.diallo861@gmail.com,+221754594484,Dakar,Réclamation
+C00862,Sy,Astou,astou.sy862@gmail.com,+221737660329,Dakar,Réclamation
+C00863,Diallo,Moussa,moussa.diallo863@gmail.com,+221713732142,Mbour,Client fidèle
+C00864,Gueye,Awa,awa.gueye864@gmail.com,+221701461039,Ziguinchor,Achat terminé
+C00865,Fall,Fatou,fatou.fall865@gmail.com,+221751391333,Touba,Commande validée
+C00866,Diop,Cheikh,cheikh.diop866@gmail.com,+221704320817,Thiès,Client fidèle
+C00867,Diallo,Mamadou,mamadou.diallo867@gmail.com,+221764489385,Saint-Louis,Prospect
+C00868,Pouye,Ibrahima,ibrahima.pouye868@gmail.com,+221713464557,Touba,Achat terminé
+C00869,Diop,Mamadou,mamadou.diop869@gmail.com,+221761043754,Dakar,Prospect
+C00870,Mbaye,Seynabou,seynabou.mbaye870@gmail.com,+221715887907,Saint-Louis,Client fidèle
+C00871,Sow,Awa,awa.sow871@gmail.com,+221714160704,Touba,Client fidèle
+C00872,Fall,Cheikh,cheikh.fall872@gmail.com,+221706280353,Dakar,Achat terminé
+C00873,Ndiaye,Awa,awa.ndiaye873@gmail.com,+221733837132,Touba,Achat terminé
+C00874,Fall,Ibrahima,ibrahima.fall874@gmail.com,+221734309193,Kaolack,Premier contact
+C00875,Sow,Seydina,seydina.sow875@gmail.com,+221779237467,Dakar,Commande validée
+C00876,Diop,Fatou,fatou.diop876@gmail.com,+221777434613,Mbour,Client fidèle
+C00877,Pouye,Astou,astou.pouye877@gmail.com,+221719223689,Thiès,Réclamation
+C00878,Faye,Astou,astou.faye878@gmail.com,+221773368119,Mbour,Client fidèle
+C00879,Ndiaye,Khadija,khadija.ndiaye879@gmail.com,+221751880497,Saint-Louis,Prospect
+C00880,Sy,Astou,astou.sy880@gmail.com,+221721574722,Thiès,Ajout au panier
+C00881,Diop,Khadija,khadija.diop881@gmail.com,+221773208034,Saint-Louis,Prospect
+C00882,Ndiaye,Astou,astou.ndiaye882@gmail.com,+221761553634,Thiès,Ajout au panier
+C00883,Pouye,Seynabou,seynabou.pouye883@gmail.com,+221774406338,Touba,Réclamation
+C00884,Ndiaye,Fatou,fatou.ndiaye884@gmail.com,+221776510400,Kaolack,Prospect
+C00885,Mbaye,Ibrahima,ibrahima.mbaye885@gmail.com,+221762596747,Thiès,Commande validée
+C00886,Gueye,Seynabou,seynabou.gueye886@gmail.com,+221738071759,Ziguinchor,Premier contact
+C00887,Mbaye,Moussa,moussa.mbaye887@gmail.com,+221726828846,Touba,Premier contact
+C00888,Pouye,Moussa,moussa.pouye888@gmail.com,+221714889622,Ziguinchor,Achat terminé
+C00889,Diop,Cheikh,cheikh.diop889@gmail.com,+221749659298,Mbour,Ajout au panier
+C00890,Pouye,Mamadou,mamadou.pouye890@gmail.com,+221755503746,Ziguinchor,Ajout au panier
+C00891,Ndiaye,Mamadou,mamadou.ndiaye891@gmail.com,+221712185083,Saint-Louis,Prospect
+C00892,Pouye,Awa,awa.pouye892@gmail.com,+221768487326,Ziguinchor,Ajout au panier
+C00893,Sy,Astou,astou.sy893@gmail.com,+221719360291,Ziguinchor,Premier contact
+C00894,Ndiaye,Mariama,mariama.ndiaye894@gmail.com,+221727081006,Mbour,Ajout au panier
+C00895,Sow,Fatou,fatou.sow895@gmail.com,+221766735071,Mbour,Premier contact
+C00896,Sow,Seynabou,seynabou.sow896@gmail.com,+221733817999,Saint-Louis,Réclamation
+C00897,Pouye,Ibrahima,ibrahima.pouye897@gmail.com,+221727968467,Dakar,Relance commerciale
+C00898,Sy,Astou,astou.sy898@gmail.com,+221722519753,Touba,Premier contact
+C00899,Mbaye,Fatou,fatou.mbaye899@gmail.com,+221727867704,Mbour,Commande validée
+C00900,Sarr,Ibrahima,ibrahima.sarr900@gmail.com,+221713040090,Kaolack,Ajout au panier
+C00901,Pouye,Mariama,mariama.pouye901@gmail.com,+221772811187,Ziguinchor,Client fidèle
+C00902,Diop,Khadija,khadija.diop902@gmail.com,+221739031584,Ziguinchor,Prospect
+C00903,Gueye,Mamadou,mamadou.gueye903@gmail.com,+221732451628,Touba,Premier contact
+C00904,Faye,Mamadou,mamadou.faye904@gmail.com,+221733764541,Saint-Louis,Relance commerciale
+C00905,Ba,Khadija,khadija.ba905@gmail.com,+221708010985,Dakar,Premier contact
+C00906,Sow,Moussa,moussa.sow906@gmail.com,+221742511175,Thiès,Ajout au panier
+C00907,Mbaye,Mamadou,mamadou.mbaye907@gmail.com,+221755471336,Mbour,Premier contact
+C00908,Diop,Mamadou,mamadou.diop908@gmail.com,+221772258932,Kaolack,Réclamation
+C00909,Mbaye,Mamadou,mamadou.mbaye909@gmail.com,+221767576765,Kaolack,Premier contact
+C00910,Sow,Awa,awa.sow910@gmail.com,+221758658891,Mbour,Réclamation
+C00911,Pouye,Seydina,seydina.pouye911@gmail.com,+221768132458,Ziguinchor,Client fidèle
+C00912,Sarr,Fatou,fatou.sarr912@gmail.com,+221774588264,Touba,Réclamation
+C00913,Sarr,Seynabou,seynabou.sarr913@gmail.com,+221767691055,Kaolack,Réclamation
+C00914,Fall,Awa,awa.fall914@gmail.com,+221702642622,Ziguinchor,Commande validée
+C00915,Faye,Fatou,fatou.faye915@gmail.com,+221701236214,Thiès,Relance commerciale
+C00916,Sow,Awa,awa.sow916@gmail.com,+221706481596,Touba,Commande validée
+C00917,Diop,Mariama,mariama.diop917@gmail.com,+221704215434,Touba,Achat terminé
+C00918,Faye,Mariama,mariama.faye918@gmail.com,+221766051985,Kaolack,Prospect
+C00919,Faye,Awa,awa.faye919@gmail.com,+221704808532,Dakar,Relance commerciale
+C00920,Sow,Fatou,fatou.sow920@gmail.com,+221732261929,Mbour,Client fidèle
+C00921,Ndiaye,Mariama,mariama.ndiaye921@gmail.com,+221782392663,Saint-Louis,Réclamation
+C00922,Fall,Awa,awa.fall922@gmail.com,+221738526111,Kaolack,Premier contact
+C00923,Fall,Seynabou,seynabou.fall923@gmail.com,+221766641521,Dakar,Prospect
+C00924,Mbaye,Seynabou,seynabou.mbaye924@gmail.com,+221714223738,Touba,Premier contact
+C00925,Sow,Astou,astou.sow925@gmail.com,+221717483282,Touba,Relance commerciale
+C00926,Sy,Cheikh,cheikh.sy926@gmail.com,+221768350876,Ziguinchor,Réclamation
+C00927,Ndiaye,Mamadou,mamadou.ndiaye927@gmail.com,+221739344858,Thiès,Prospect
+C00928,Gueye,Ibrahima,ibrahima.gueye928@gmail.com,+221759814452,Kaolack,Premier contact
+C00929,Fall,Cheikh,cheikh.fall929@gmail.com,+221743618164,Saint-Louis,Prospect
+C00930,Faye,Seynabou,seynabou.faye930@gmail.com,+221713979673,Kaolack,Achat terminé
+C00931,Gueye,Moussa,moussa.gueye931@gmail.com,+221723630257,Thiès,Commande validée
+C00932,Diop,Seynabou,seynabou.diop932@gmail.com,+221775495788,Touba,Achat terminé
+C00933,Sy,Khadija,khadija.sy933@gmail.com,+221764368673,Dakar,Commande validée
+C00934,Mbaye,Ibrahima,ibrahima.mbaye934@gmail.com,+221721009460,Touba,Relance commerciale
+C00935,Sarr,Astou,astou.sarr935@gmail.com,+221745036428,Dakar,Client fidèle
+C00936,Fall,Awa,awa.fall936@gmail.com,+221739305597,Kaolack,Réclamation
+C00937,Diop,Khadija,khadija.diop937@gmail.com,+221757880543,Mbour,Premier contact
+C00938,Ba,Seynabou,seynabou.ba938@gmail.com,+221788619568,Mbour,Réclamation
+C00939,Fall,Fatou,fatou.fall939@gmail.com,+221774079269,Kaolack,Ajout au panier
+C00940,Sow,Awa,awa.sow940@gmail.com,+221751369130,Mbour,Réclamation
+C00941,Faye,Cheikh,cheikh.faye941@gmail.com,+221769231865,Touba,Commande validée
+C00942,Mbaye,Cheikh,cheikh.mbaye942@gmail.com,+221783243149,Thiès,Premier contact
+C00943,Ba,Cheikh,cheikh.ba943@gmail.com,+221783024859,Kaolack,Client fidèle
+C00944,Gueye,Fatou,fatou.gueye944@gmail.com,+221728361899,Mbour,Ajout au panier
+C00945,Pouye,Seynabou,seynabou.pouye945@gmail.com,+221723715146,Dakar,Commande validée
+C00946,Sarr,Awa,awa.sarr946@gmail.com,+221722404887,Touba,Premier contact
+C00947,Mbaye,Moussa,moussa.mbaye947@gmail.com,+221737070546,Ziguinchor,Réclamation
+C00948,Pouye,Seydina,seydina.pouye948@gmail.com,+221725887537,Ziguinchor,Client fidèle
+C00949,Sy,Mamadou,mamadou.sy949@gmail.com,+221773140882,Ziguinchor,Premier contact
+C00950,Diop,Ibrahima,ibrahima.diop950@gmail.com,+221773206216,Thiès,Réclamation
+C00951,Fall,Mariama,mariama.fall951@gmail.com,+221764604711,Ziguinchor,Ajout au panier
+C00952,Pouye,Mariama,mariama.pouye952@gmail.com,+221762050246,Thiès,Premier contact
+C00953,Sy,Moussa,moussa.sy953@gmail.com,+221758954808,Thiès,Premier contact
+C00954,Sy,Seydina,seydina.sy954@gmail.com,+221788786261,Kaolack,Achat terminé
+C00955,Ndiaye,Ibrahima,ibrahima.ndiaye955@gmail.com,+221741556182,Touba,Premier contact
+C00956,Mbaye,Seynabou,seynabou.mbaye956@gmail.com,+221706870869,Dakar,Prospect
+C00957,Diop,Seynabou,seynabou.diop957@gmail.com,+221721923716,Ziguinchor,Premier contact
+C00958,Diallo,Fatou,fatou.diallo958@gmail.com,+221765241164,Ziguinchor,Premier contact
+C00959,Sarr,Ibrahima,ibrahima.sarr959@gmail.com,+221787268280,Thiès,Premier contact
+C00960,Mbaye,Moussa,moussa.mbaye960@gmail.com,+221717827712,Mbour,Prospect
+C00961,Fall,Cheikh,cheikh.fall961@gmail.com,+221749228781,Touba,Achat terminé
+C00962,Diallo,Fatou,fatou.diallo962@gmail.com,+221719187101,Touba,Ajout au panier
+C00963,Sy,Fatou,fatou.sy963@gmail.com,+221759475155,Kaolack,Réclamation
+C00964,Diallo,Mamadou,mamadou.diallo964@gmail.com,+221745351255,Touba,Achat terminé
+C00965,Ba,Moussa,moussa.ba965@gmail.com,+221775500435,Saint-Louis,Relance commerciale
+C00966,Sow,Cheikh,cheikh.sow966@gmail.com,+221763382671,Dakar,Commande validée
+C00967,Mbaye,Fatou,fatou.mbaye967@gmail.com,+221724652365,Dakar,Commande validée
+C00968,Ba,Ibrahima,ibrahima.ba968@gmail.com,+221749442402,Touba,Ajout au panier
+C00969,Gueye,Khadija,khadija.gueye969@gmail.com,+221761916083,Kaolack,Relance commerciale
+C00970,Sow,Fatou,fatou.sow970@gmail.com,+221779050789,Thiès,Relance commerciale
+C00971,Sy,Mamadou,mamadou.sy971@gmail.com,+221726525998,Saint-Louis,Prospect
+C00972,Mbaye,Fatou,fatou.mbaye972@gmail.com,+221775528685,Mbour,Prospect
+C00973,Faye,Mamadou,mamadou.faye973@gmail.com,+221722011847,Ziguinchor,Réclamation
+C00974,Mbaye,Mamadou,mamadou.mbaye974@gmail.com,+221733261293,Kaolack,Achat terminé
+C00975,Sy,Cheikh,cheikh.sy975@gmail.com,+221731424519,Touba,Prospect
+C00976,Diop,Ibrahima,ibrahima.diop976@gmail.com,+221764478636,Ziguinchor,Premier contact
+C00977,Gueye,Mamadou,mamadou.gueye977@gmail.com,+221738767342,Ziguinchor,Prospect
+C00978,Faye,Cheikh,cheikh.faye978@gmail.com,+221733248108,Dakar,Ajout au panier
+C00979,Pouye,Cheikh,cheikh.pouye979@gmail.com,+221702971784,Saint-Louis,Ajout au panier
+C00980,Sow,Fatou,fatou.sow980@gmail.com,+221721575107,Mbour,Relance commerciale
+C00981,Ba,Awa,awa.ba981@gmail.com,+221787697547,Mbour,Premier contact
+C00982,Faye,Seynabou,seynabou.faye982@gmail.com,+221701748344,Kaolack,Premier contact
+C00983,Sow,Mamadou,mamadou.sow983@gmail.com,+221702917955,Touba,Réclamation
+C00984,Sarr,Mariama,mariama.sarr984@gmail.com,+221749370737,Kaolack,Achat terminé
+C00985,Ba,Ibrahima,ibrahima.ba985@gmail.com,+221778664385,Mbour,Client fidèle
+C00986,Diallo,Khadija,khadija.diallo986@gmail.com,+221759931451,Mbour,Client fidèle
+C00987,Ndiaye,Seynabou,seynabou.ndiaye987@gmail.com,+221725641217,Touba,Achat terminé
+C00988,Diop,Khadija,khadija.diop988@gmail.com,+221716198239,Touba,Commande validée
+C00989,Mbaye,Awa,awa.mbaye989@gmail.com,+221736785420,Thiès,Relance commerciale
+C00990,Mbaye,Ibrahima,ibrahima.mbaye990@gmail.com,+221763392686,Ziguinchor,Premier contact
+C00991,Sarr,Moussa,moussa.sarr991@gmail.com,+221754089922,Kaolack,Commande validée
+C00992,Sow,Cheikh,cheikh.sow992@gmail.com,+221772312142,Saint-Louis,Achat terminé
+C00993,Sy,Ibrahima,ibrahima.sy993@gmail.com,+221756330896,Kaolack,Client fidèle
+C00994,Sow,Khadija,khadija.sow994@gmail.com,+221781251529,Ziguinchor,Client fidèle
+C00995,Sy,Mamadou,mamadou.sy995@gmail.com,+221709574335,Thiès,Client fidèle
+C00996,Sarr,Fatou,fatou.sarr996@gmail.com,+221742843033,Ziguinchor,Commande validée
+C00997,Sow,Astou,astou.sow997@gmail.com,+221713577262,Saint-Louis,Réclamation
+C00998,Ba,Ibrahima,ibrahima.ba998@gmail.com,+221732005298,Mbour,Prospect
+C00999,Fall,Cheikh,cheikh.fall999@gmail.com,+221769522286,Ziguinchor,Commande validée
+C01000,Ndiaye,Mariama,mariama.ndiaye1000@gmail.com,+221711581571,Kaolack,Achat terminé

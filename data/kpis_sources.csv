@@ -1,0 +1,11 @@
+source_trafic,visites,visiteurs_uniques,duree_moyenne,taux_rebond,pages_categorie_produit,pages_panier_commande,taux_conversion_estime
+Direct,1027,644,154,7.89,268,192,18.7
+Email,1036,637,158,6.08,273,206,19.88
+Facebook,1068,663,156,6.46,298,215,20.13
+Google,963,596,156,5.4,262,202,20.98
+Instagram,1005,633,153,6.47,291,221,21.99
+LinkedIn,1003,650,157,7.88,277,205,20.44
+Referral,971,615,154,6.49,278,190,19.57
+TikTok,1015,649,153,6.9,293,210,20.69
+Twitter,952,602,158,6.83,271,183,19.22
+YouTube,960,632,160,5.73,253,195,20.31
