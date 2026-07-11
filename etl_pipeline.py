@@ -2,6 +2,7 @@ import pandas as pd
 import numpy as np
 import os
 from datetime import datetime
+from minio_client import upload_all_to_minio
 
 # Fichiers sources
 CRM_FILE = "crm.csv"
@@ -50,9 +51,9 @@ def extract() -> tuple:
     pubs = pd.read_csv(PUBS_FILE)
     logs = pd.read_csv(LOGS_FILE)
 
-    print(f"    CRM : {len(crm)} clients")
-    print(f"    Publicités : {len(pubs)} campagnes")
-    print(f"    Logs Web : {len(logs)} sessions")
+    print(f"CRM : {len(crm)} clients")
+    print(f"Publicités : {len(pubs)} campagnes")
+    print(f"Logs Web : {len(logs)} sessions")
 
     return crm, pubs, logs
 
@@ -67,7 +68,7 @@ def clean_crm(crm: pd.DataFrame) -> pd.DataFrame:
     avant = len(df)
     df = df.drop_duplicates(subset="client_id")
     if len(df) < avant:
-        print(f"    {avant - len(df)} doublons supprimés")
+        print(f"{avant - len(df)} doublons supprimés")
 
     # 2. Standardisation des emails (minuscules)
     df["email"] = df["email"].str.lower().str.strip()
@@ -101,7 +102,7 @@ def clean_publicites(pubs: pd.DataFrame) -> pd.DataFrame:
     avant = len(df)
     df = df.dropna(subset=["date_diffusion"])
     if len(df) < avant:
-        print(f"  {avant - len(df)} lignes avec dates invalides supprimées")
+        print(f"{avant - len(df)} lignes avec dates invalides supprimées")
 
     # 3. Cohérence des métriques
     incohérences = df[(df["clics"] > df["impressions"]) | (df["conversions"] > df["clics"])]
@@ -175,7 +176,7 @@ def clean_logs(logs: pd.DataFrame) -> pd.DataFrame:
 
 def join_data(crm: pd.DataFrame, pubs: pd.DataFrame, logs: pd.DataFrame) -> pd.DataFrame:
     """Fusionne les 3 DataFrames en un seul."""
-    print("  → Jointure des données...")
+    print("Jointure des données...")
 
     # Logs + CRM (left join pour garder tous les logs)
     merged = logs.merge(crm, on="client_id", how="left", suffixes=("", "_client"))
@@ -198,14 +199,14 @@ def join_data(crm: pd.DataFrame, pubs: pd.DataFrame, logs: pd.DataFrame) -> pd.D
         "plateforme": "plateforme_pub"
     })
 
-    print(f"    ✓ DataFrame fusionné : {len(merged)} lignes, {len(merged.columns)} colonnes")
+    print(f"DataFrame fusionné : {len(merged)} lignes, {len(merged.columns)} colonnes")
 
     return merged
 
 
 def calculate_kpis(merged: pd.DataFrame, pubs_cleaned: pd.DataFrame) -> dict:
     """Calcule tous les KPIs agrégés."""
-    print("  → Calcul des KPIs...")
+    print("Calcul des KPIs...")
 
     kpis = {}
 
@@ -311,46 +312,48 @@ def calculate_kpis(merged: pd.DataFrame, pubs_cleaned: pd.DataFrame) -> dict:
 
 def export_results(merged: pd.DataFrame, kpis: dict):
     """Exporte les résultats dans le dossier data/."""
-    print("  → Export des résultats...")
+    print("Export des résultats...")
 
     os.makedirs(OUTPUT_DIR, exist_ok=True)
 
     # 1. Données fusionnées et nettoyées
     merged_path = os.path.join(OUTPUT_DIR, "donnees_fusionnees.csv")
     merged.to_csv(merged_path, index=False, encoding="utf-8")
-    print(f"    ✓ {merged_path}")
+    print(f"{merged_path}")
 
     # 2. KPIs par campagne
     path = os.path.join(OUTPUT_DIR, "kpis_campagnes.csv")
     kpis["campagnes"].to_csv(path, index=False, encoding="utf-8")
-    print(f"    ✓ {path}")
+    print(f"{path}")
 
     # 3. KPIs par source de trafic
     path = os.path.join(OUTPUT_DIR, "kpis_sources.csv")
     kpis["sources"].to_csv(path, index=False, encoding="utf-8")
-    print(f"    ✓ {path}")
+    print(f"{path}")
 
     # 4. KPIs par plateforme publicitaire
     path = os.path.join(OUTPUT_DIR, "kpis_plateformes.csv")
     kpis["plateformes"].to_csv(path, index=False, encoding="utf-8")
-    print(f"    ✓ {path}")
+    print(f"{path}")
 
     # 5. KPIs par catégorie de page
     path = os.path.join(OUTPUT_DIR, "kpis_pages.csv")
     kpis["pages"].to_csv(path, index=False, encoding="utf-8")
-    print(f"    ✓ {path}")
+    print(f"{path}")
 
     # 6. KPIs par ville
     path = os.path.join(OUTPUT_DIR, "kpis_villes.csv")
     kpis["villes"].to_csv(path, index=False, encoding="utf-8")
-    print(f"    ✓ {path}")
+    print(f"{path}")
 
 
-def run_etl():
-    """Exécute le pipeline ETL complet."""
-    print("\n" + "=" * 60)
-    print("  PIPELINE ETL - CAMPAGNES MARKETING")
-    print("=" * 60)
+def run_etl(upload_to_minio=True):
+    """Exécute le pipeline ETL complet.
+
+    Args:
+        upload_to_minio: Si True, upload les données vers MinIO
+    """
+    print("PIPELINE ETL - CAMPAGNES MARKETING")
 
     # 1. Extraction
     crm, pubs, logs = extract()
@@ -366,20 +369,32 @@ def run_etl():
     # 4. Calcul des KPIs
     kpis = calculate_kpis(merged, pubs_clean)
 
-    # 5. Export
+    # 5. Export local
     export_results(merged, kpis)
 
-    print("\n" + "=" * 60)
+    # 6. Upload vers MinIO (architecture Medallion)
+    if upload_to_minio:
+        try:
+            upload_all_to_minio(
+                crm_clean=crm_clean,
+                pubs_clean=pubs_clean,
+                logs_clean=logs_clean,
+                merged_df=merged,
+                kpis=kpis
+            )
+        except Exception as e:
+            print(f"\nAttention : Impossible d'uploader vers MinIO ({e})")
+            print("Les données sont sauvegardées localement dans data/")
+
     print("  Pipeline ETL terminé avec succès !")
-    print("=" * 60)
 
     # Résumé rapide
     print(f"\n  Résumé des KPIs :")
-    print(f"    • {len(kpis['campagnes'])} campagnes analysées")
-    print(f"    • {len(kpis['sources'])} sources de trafic")
-    print(f"    • {len(kpis['plateformes'])} plateformes publicitaires")
-    print(f"    • {len(kpis['pages'])} catégories de pages")
-    print(f"    • {len(kpis['villes'])} villes visitées")
+    print(f"{len(kpis['campagnes'])} campagnes analysées")
+    print(f"{len(kpis['sources'])} sources de trafic")
+    print(f"{len(kpis['plateformes'])} plateformes publicitaires")
+    print(f"{len(kpis['pages'])} catégories de pages")
+    print(f"{len(kpis['villes'])} villes visitées")
     print()
 
     return merged, kpis
