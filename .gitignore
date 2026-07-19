@@ -1,0 +1,24 @@
+# === Secrets et configuration locale ===
+.env
+airflow/.env
+
+# === Python ===
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.venv/
+venv/
+
+# === Airflow ===
+airflow/logs/
+airflow/plugins/__pycache__/
+airflow/dags/__pycache__/
+
+# === Système ===
+.DS_Store
+Thumbs.db
+
+# === Éditeurs ===
+.vscode/
+.idea/
